@@ -1,0 +1,212 @@
+// =============================================================================
+// SHOPPULSE POWER BI — PRODUCTION DAX MEASURES LIBRARY
+// Star Schema Tables: customers, products, orders, order_items,
+//                     payments, deliveries, returns, DimDate
+// =============================================================================
+
+// -----------------------------------------------------------------------------
+// PAGE 1: EXECUTIVE OVERVIEW MEASURES
+// -----------------------------------------------------------------------------
+Total Orders =
+COUNTROWS(orders)
+
+Active Orders =
+CALCULATE(
+    COUNTROWS(orders),
+    orders[order_status] <> "Cancelled"
+)
+
+Cancelled Orders =
+CALCULATE(
+    COUNTROWS(orders),
+    orders[order_status] = "Cancelled"
+)
+
+Cancellation Rate % =
+DIVIDE([Cancelled Orders], [Total Orders], 0)
+
+Total Revenue =
+CALCULATE(
+    SUMX(
+        order_items,
+        order_items[quantity] * order_items[unit_price] - order_items[discount]
+    ),
+    orders[order_status] <> "Cancelled"
+)
+
+Total COGS =
+CALCULATE(
+    SUMX(
+        order_items,
+        order_items[quantity] * RELATED(products[cost_price])
+    ),
+    orders[order_status] <> "Cancelled"
+)
+
+Total Gross Profit =
+[Total Revenue] - [Total COGS]
+
+Gross Margin % =
+DIVIDE([Total Gross Profit], [Total Revenue], 0)
+
+Total Refunds =
+SUM(returns[refund_amount])
+
+Net Retained Revenue =
+[Total Revenue] - [Total Refunds]
+
+Total Customers =
+DISTINCTCOUNT(orders[customer_id])
+
+Average Order Value =
+DIVIDE([Total Revenue], [Active Orders], 0)
+
+Returned Items =
+COUNTROWS(returns)
+
+Fulfilled Line Items =
+CALCULATE(
+    COUNTROWS(order_items),
+    orders[order_status] IN {"Delivered", "Returned"}
+)
+
+Return Rate % =
+DIVIDE([Returned Items], [Fulfilled Line Items], 0)
+
+Revenue MoM % =
+VAR PrevMonthRev =
+    CALCULATE([Total Revenue], DATEADD(DimDate[Date], -1, MONTH))
+RETURN
+    DIVIDE([Total Revenue] - PrevMonthRev, PrevMonthRev, BLANK())
+
+Revenue YoY % =
+VAR PrevYearRev =
+    CALCULATE([Total Revenue], SAMEPERIODLASTYEAR(DimDate[Date]))
+RETURN
+    DIVIDE([Total Revenue] - PrevYearRev, PrevYearRev, BLANK())
+
+
+// -----------------------------------------------------------------------------
+// PAGE 2: CUSTOMER ANALYTICS MEASURES
+// -----------------------------------------------------------------------------
+Customer Order Count =
+CALCULATE(
+    COUNTROWS(orders),
+    orders[order_status] <> "Cancelled"
+)
+
+Repeat Customers =
+COUNTROWS(
+    FILTER(
+        VALUES(customers[customer_id]),
+        CALCULATE(COUNTROWS(orders), orders[order_status] <> "Cancelled") >= 2
+    )
+)
+
+One-Time Customers =
+COUNTROWS(
+    FILTER(
+        VALUES(customers[customer_id]),
+        CALCULATE(COUNTROWS(orders), orders[order_status] <> "Cancelled") = 1
+    )
+)
+
+Repeat Customer Share % =
+DIVIDE([Repeat Customers], [Repeat Customers] + [One-Time Customers], 0)
+
+Repeat Customer Revenue =
+SUMX(
+    FILTER(
+        VALUES(customers[customer_id]),
+        CALCULATE(COUNTROWS(orders), orders[order_status] <> "Cancelled") >= 2
+    ),
+    [Total Revenue]
+)
+
+Repeat Revenue Share % =
+DIVIDE([Repeat Customer Revenue], [Total Revenue], 0)
+
+Average Purchase Frequency =
+DIVIDE([Active Orders], DISTINCTCOUNT(orders[customer_id]), 0)
+
+Estimated Customer LTV =
+DIVIDE([Total Revenue], DISTINCTCOUNT(orders[customer_id]), 0)
+
+
+// -----------------------------------------------------------------------------
+// PAGE 3: PRODUCT ANALYTICS MEASURES
+// -----------------------------------------------------------------------------
+Total Units Sold =
+CALCULATE(
+    SUM(order_items[quantity]),
+    orders[order_status] <> "Cancelled"
+)
+
+Total Discount Given =
+CALCULATE(
+    SUM(order_items[discount]),
+    orders[order_status] <> "Cancelled"
+)
+
+Average Discount % =
+VAR GrossSales =
+    CALCULATE(
+        SUMX(order_items, order_items[quantity] * order_items[unit_price]),
+        orders[order_status] <> "Cancelled"
+    )
+RETURN
+    DIVIDE([Total Discount Given], GrossSales, 0)
+
+
+// -----------------------------------------------------------------------------
+// PAGE 4: OPERATIONS ANALYTICS MEASURES
+// -----------------------------------------------------------------------------
+Completed Deliveries =
+CALCULATE(
+    COUNTROWS(deliveries),
+    NOT(ISBLANK(deliveries[actual_delivery_date]))
+)
+
+On-Time Deliveries =
+CALCULATE(
+    COUNTROWS(deliveries),
+    deliveries[delivery_status] = "Delivered"
+)
+
+Delayed Deliveries =
+CALCULATE(
+    COUNTROWS(deliveries),
+    deliveries[delivery_status] = "Delayed"
+)
+
+On-Time Delivery % =
+DIVIDE([On-Time Deliveries], [Completed Deliveries], 0)
+
+Delayed Order Rate % =
+DIVIDE([Delayed Deliveries], [Completed Deliveries], 0)
+
+Avg Delivery Days =
+AVERAGEX(
+    FILTER(
+        deliveries,
+        NOT(ISBLANK(deliveries[actual_delivery_date]))
+    ),
+    DATEDIFF(RELATED(orders[order_date]), deliveries[actual_delivery_date], DAY)
+)
+
+Payment Attempts =
+COUNTROWS(payments)
+
+Payment Success Rate % =
+DIVIDE(
+    CALCULATE(COUNTROWS(payments), payments[payment_status] = "Success"),
+    [Payment Attempts],
+    0
+)
+
+Payment Failure Rate % =
+DIVIDE(
+    CALCULATE(COUNTROWS(payments), payments[payment_status] = "Failed"),
+    [Payment Attempts],
+    0
+)

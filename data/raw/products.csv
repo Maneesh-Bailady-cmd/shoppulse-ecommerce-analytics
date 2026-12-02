@@ -1,0 +1,603 @@
+product_id,product_name,category,subcategory,brand,selling_price,cost_price
+PROD0001,Samsung 5G Smartphone 128GB,Electrnics,Smartphones,Samsung,13399,11271.93
+PROD0002,Xiaomi 5G Smartphone 128GB,Electrnics,Smartphones,Xiaomi,14149,12531.65
+PROD0003,Realme 5G Smartphone 128GB,Electrnics,Smartphones,Realme,56999,48461.64
+PROD0004,OnePlus 5G Smartphone 128GB,Electrnics,Smartphones,OnePlus,71999,61469.81
+PROD0005,Apple 5G Smartphone 128GB,Electrnics,Smartphones,Apple,79099,70267.43
+PROD0006,Vivo 5G Smartphone 128GB,Electrnics,Smartphones,Vivo,74699,65170.35
+PROD0007,Samsung Pro Max 256GB,Electronics,Smartphones,Samsung,24899,21192.62
+PROD0008,Xiaomi Pro Max 256GB,Electronics,Smartphones,Xiaomi,56349,47335.82
+PROD0009,Realme Pro Max 256GB,Electronics,Smartphones,Realme,36049,30310.46
+PROD0010,OnePlus Pro Max 256GB,Electronics,Smartphones,OnePlus,42649,37247.15
+PROD0011,Apple Pro Max 256GB,Electronics,Smartphones,Apple,14499,12146.35
+PROD0012,Vivo Pro Max 256GB,ELECTRONICS,Smartphones,Vivo,52799,44863.51
+PROD0013,Samsung Note Series 5G,Electronics,Smartphones,Samsung,42749,36322.3
+PROD0014,Xiaomi Note Series 5G,Electronics,Smartphones,Xiaomi,19649,16416.4
+PROD0015,Realme Note Series 5G,Electronics,Smartphones,Realme,70499,62098.69
+PROD0016,OnePlus Note Series 5G,Electronics,Smartphones,OnePlus,64399,55157.63
+PROD0017,Apple Note Series 5G,Electronics,Smartphones,Apple,65599,55736.78
+PROD0018,Vivo Note Series 5G,Electronics,Smartphones,Vivo,27049,23184.4
+PROD0019,Samsung Nord CE Lite,Electronics,Smartphones,Samsung,20299,18038.1
+PROD0020,Xiaomi Nord CE Lite,Electronics,Smartphones,Xiaomi,14099,11465.18
+PROD0021,Realme Nord CE Lite,Electronics,Smartphones,Realme,79299,70325.65
+PROD0022,OnePlus Nord CE Lite,Electronics,Smartphones,OnePlus,24899,21189.21
+PROD0023,Apple Nord CE Lite,Electronics,Smartphones,Apple,55849,48935.41
+PROD0024,Vivo Nord CE Lite,Electronics,Smartphones,Vivo,26449,22451.87
+PROD0025,Samsung Ultra 5G,Electronics,Smartphones,Samsung,15349,13005.43
+PROD0026,Xiaomi Ultra 5G,Electronics,Smartphones,Xiaomi,72049,58434.68
+PROD0027,Realme Ultra 5G,Electronics,Smartphones,Realme,48799,41985.55
+PROD0028,OnePlus Ultra 5G,Electronics,Smartphones,OnePlus,64299,52586.75
+PROD0029,Apple Ultra 5G,Electronics,Smartphones,Apple,44849,36882.69
+PROD0030,Vivo Ultra 5G,Electronics,Smartphones,Vivo,41049,35055.51
+PROD0031,HP Thin & Light Laptop i5,Electronics,Laptops & Accessories,HP,40249,33102.53
+PROD0032,Lenovo Thin & Light Laptop i5,Electronics,Laptops & Accessories,Lenovo,17999,13928.28
+PROD0033,Dell Thin & Light Laptop i5,Electronics,Laptops & Accessories,Dell,65899,53382.95
+PROD0034,Asus Thin & Light Laptop i5,Electronics,Laptops & Accessories,Asus,54649,46177.79
+PROD0035,Logitech Thin & Light Laptop i5,Electronics,Laptops & Accessories,Logitech,48149,40257.25
+PROD0036,Acer Thin & Light Laptop i5,Electronics,Laptops & Accessories,Acer,12599,10285.74
+PROD0037,HP Gaming Laptop RTX,Electronics,Laptops & Accessories,HP,2999,2512.98
+PROD0038,Lenovo Gaming Laptop RTX,Electronics,Laptops & Accessories,Lenovo,16149,13167.55
+PROD0039,Dell Gaming Laptop RTX,Electronics,Laptops & Accessories,Dell,34699,27588.51
+PROD0040,Asus Gaming Laptop RTX,Electronics,Laptops & Accessories,Asus,9199,7556.71
+PROD0041,Logitech Gaming Laptop RTX,Electronics,Laptops & Accessories,Logitech,3949,3087.75
+PROD0042,Acer Gaming Laptop RTX,Electronics,Laptops & Accessories,Acer,61699,46954.58
+PROD0043,HP Wireless Mouse,Electronics,Laptops & Accessories,HP,36249,28151.82
+PROD0044,Lenovo Wireless Mouse,Electronics,Laptops & Accessories,Lenovo,32149,27251.7
+PROD0045,Dell Wireless Mouse,Electronics,Laptops & Accessories,Dell,58049,50205.53
+PROD0046,Asus Wireless Mouse,Electronics,Laptops & Accessories,Asus,"₹41,349.00",31714.62
+PROD0047,Logitech Wireless Mouse,Electronics,Laptops & Accessories,Logitech,19349,16296.4
+PROD0048,Acer Wireless Mouse,Electronics,Laptops & Accessories,Acer,8049,6557.07
+PROD0049,HP Mechanical Keyboard,Electronics,Laptops & Accessories,HP,44299,36052.92
+PROD0050,Lenovo Mechanical Keyboard,Electronics,Laptops & Accessories,Lenovo,23949,19704.18
+PROD0051,Dell Mechanical Keyboard,Electronics,Laptops & Accessories,Dell,57699,44207.34
+PROD0052,Asus Mechanical Keyboard,Electronics,Laptops & Accessories,Asus,23099,18477.55
+PROD0053,Logitech Mechanical Keyboard,Electronics,Laptops & Accessories,Logitech,57049,45653.68
+PROD0054,Acer Mechanical Keyboard,Electronics,Laptops & Accessories,Acer,61399,48932.67
+PROD0055,HP USB-C Hub,Electronics,Laptops & Accessories,HP,17699,14223.88
+PROD0056,Lenovo USB-C Hub,Electronics,Laptops & Accessories,Lenovo,38949,32434.59
+PROD0057,Dell USB-C Hub,Electronics,Laptops & Accessories,Dell,6449,5020.19
+PROD0058,Asus USB-C Hub,Electronics,Laptops & Accessories,Asus,54849,47546.57
+PROD0059,Logitech USB-C Hub,Electronics,Laptops & Accessories,Logitech,50299,40131.78
+PROD0060,Acer USB-C Hub,Electronics,Laptops & Accessories,Acer,25699,20125.64
+PROD0061,boAt TWS Earbuds ANC,Electronics,Audio & Wearables,boAt,16799,11367.18
+PROD0062,Noise TWS Earbuds ANC,Electronics,Audio & Wearables,Noise,2649,1946.16
+PROD0063,Sony TWS Earbuds ANC,Electronics,Audio & Wearables,Sony,1749,1210.89
+PROD0064,JBL TWS Earbuds ANC,Electronics,Audio & Wearables,JBL,9149,6313.48
+PROD0065,OnePlus TWS Earbuds ANC,Electronics,Audio & Wearables,OnePlus,16149,12468.1
+PROD0066,Apple TWS Earbuds ANC,Electronics,Audio & Wearables,Apple,18949,13650.08
+PROD0067,boAt AMOLED Smartwatch,Electronics,Audio & Wearables,boAt,19399,14814.0
+PROD0068,Noise AMOLED Smartwatch,Electronics,Audio & Wearables,Noise,"₹7,799.00",5654.31
+PROD0069,Sony AMOLED Smartwatch,Electronics,Audio & Wearables,Sony,18849,14464.59
+PROD0070,JBL AMOLED Smartwatch,Electronics,Audio & Wearables,JBL,11499,8785.92
+PROD0071,OnePlus AMOLED Smartwatch,Electronics,Audio & Wearables,OnePlus,5399,3817.55
+PROD0072,Apple AMOLED Smartwatch,Electronics,Audio & Wearables,Apple,6449,4808.37
+PROD0073,boAt Bluetooth Neckband,Electronics,Audio & Wearables,boAt,13799,9424.76
+PROD0074,Noise Bluetooth Neckband,Electronics,Audio & Wearables,Noise,1849,1392.4
+PROD0075,Sony Bluetooth Neckband,Electronics,Audio & Wearables,Sony,11099,7445.97
+PROD0076,JBL Bluetooth Neckband,Electronics,Audio & Wearables,JBL,"₹8,149.00",6073.83
+PROD0077,OnePlus Bluetooth Neckband,Electronics,Audio & Wearables,OnePlus,2949,2226.06
+PROD0078,Apple Bluetooth Neckband,Electronics,Audio & Wearables,Apple,10549,7856.2
+PROD0079,boAt Portable Soundbar,Electronics,Audio & Wearables,boAt,12349,9184.89
+PROD0080,Noise Portable Soundbar,Electronics,Audio & Wearables,Noise,5699,4004.53
+PROD0081,Sony Portable Soundbar,Electronics,Audio & Wearables,Sony,14849,9943.68
+PROD0082,JBL Portable Soundbar,Electronics,Audio & Wearables,JBL,11849,7894.8
+PROD0083,OnePlus Portable Soundbar,Electronics,Audio & Wearables,OnePlus,"₹5,249.00",3761.21
+PROD0084,Apple Portable Soundbar,Electronics,Audio & Wearables,Apple,9899,6898.26
+PROD0085,boAt Over-Ear Headphones,Electronics,Audio & Wearables,boAt,5549,4241.5
+PROD0086,Noise Over-Ear Headphones,Electronics,Audio & Wearables,Noise,9449,6598.27
+PROD0087,Sony Over-Ear Headphones,Electronics,Audio & Wearables,Sony,14699,10276.27
+PROD0088,JBL Over-Ear Headphones,Electronics,Audio & Wearables,JBL,13399,10194.08
+PROD0089,OnePlus Over-Ear Headphones,ELECTRONICS,Audio & Wearables,OnePlus,16099,11474.88
+PROD0090,Apple Over-Ear Headphones,Electronics,Audio & Wearables,Apple,2499,1872.7
+PROD0091,Samsung 11-inch Wi-Fi Tablet,Electronics,Tablets & Peripherals,Samsung,11599,9689.68
+PROD0092,Lenovo 11-inch Wi-Fi Tablet,Electronics,Tablets & Peripherals,Lenovo,6749,5074.97
+PROD0093,Apple 11-inch Wi-Fi Tablet,Electronics,Tablets & Peripherals,Apple,18699,15041.99
+PROD0094,SanDisk 11-inch Wi-Fi Tablet,Electronics,Tablets & Peripherals,SanDisk,32649,26444.2
+PROD0095,TP-Link 11-inch Wi-Fi Tablet,Electronics,Tablets & Peripherals,TP-Link,13599,11251.55
+PROD0096,Samsung 1TB Portable SSD,Electronics,Tablets & Peripherals,Samsung,4699,3891.39
+PROD0097,Lenovo 1TB Portable SSD,Electronics,Tablets & Peripherals,Lenovo,32999,26002.21
+PROD0098,Apple 1TB Portable SSD,Electronics,Tablets & Peripherals,Apple,24049,19469.18
+PROD0099,SanDisk 1TB Portable SSD,Electronics,Tablets & Peripherals,SanDisk,20299,15782.86
+PROD0100,TP-Link 1TB Portable SSD,Electronics,Tablets & Peripherals,TP-Link,17399,14155.32
+PROD0101,Samsung Dual-Band Wi-Fi 6 Router,Electronics,Tablets & Peripherals,Samsung,11049,9134.53
+PROD0102,Lenovo Dual-Band Wi-Fi 6 Router,Electronics,Tablets & Peripherals,Lenovo,23399,19703.07
+PROD0103,Apple Dual-Band Wi-Fi 6 Router,Electronics,Tablets & Peripherals,Apple,7499,5886.19
+PROD0104,SanDisk Dual-Band Wi-Fi 6 Router,Electronics,Tablets & Peripherals,SanDisk,32499,26676.85
+PROD0105,TP-Link Dual-Band Wi-Fi 6 Router,Electronics,Tablets & Peripherals,TP-Link,1649,1280.44
+PROD0106,Samsung Power Bank 20000mAh,Electronics,Tablets & Peripherals,Samsung,2849,2317.61
+PROD0107,Lenovo Power Bank 20000mAh,Electronics,Tablets & Peripherals,Lenovo,18699,14339.57
+PROD0108,Apple Power Bank 20000mAh,Electronics,Tablets & Peripherals,Apple,31199,25087.16
+PROD0109,SanDisk Power Bank 20000mAh,Electronics,Tablets & Peripherals,SanDisk,35099,28357.97
+PROD0110,TP-Link Power Bank 20000mAh,Electronics,Tablets & Peripherals,TP-Link,19649,15844.7
+PROD0111,Samsung 11-inch Wi-Fi Tablet (V2),Electronics,Tablets & Peripherals,Samsung,25249,20341.37
+PROD0112,Lenovo 11-inch Wi-Fi Tablet (V2),Electronics,Tablets & Peripherals,Lenovo,37349,28293.2
+PROD0113,Apple 11-inch Wi-Fi Tablet (V2),Electronics,Tablets & Peripherals,Apple,16349,13853.38
+PROD0114,SanDisk 11-inch Wi-Fi Tablet (V2),Electronics,Tablets & Peripherals,SanDisk,22449,18483.37
+PROD0115,TP-Link 11-inch Wi-Fi Tablet (V2),Electronics,Tablets & Peripherals,TP-Link,13699,10952.71
+PROD0116,Samsung 1TB Portable SSD (V2),Electronics,Tablets & Peripherals,Samsung,"₹32,449.00",24912.06
+PROD0117,Lenovo 1TB Portable SSD (V2),Electronics,Tablets & Peripherals,Lenovo,22899,17629.89
+PROD0118,Apple 1TB Portable SSD (V2),Electronics,Tablets & Peripherals,Apple,13199,10503.6
+PROD0119,SanDisk 1TB Portable SSD (V2),Electronics,Tablets & Peripherals,SanDisk,4049,3418.27
+PROD0120,TP-Link 1TB Portable SSD (V2),Electronics,Tablets & Peripherals,TP-Link,7499,5754.61
+PROD0121,Allen Solly Slim Fit Cotton Shirt,Fashion,Men's Apparel,Allen Solly,3249,1733.64
+PROD0122,Peter England Slim Fit Cotton Shirt,Fashion,Men's Apparel,Peter England,699,372.4
+PROD0123,US Polo Assn Slim Fit Cotton Shirt,Fashion,Men's Apparel,US Polo Assn,1399,695.22
+PROD0124,Levi's Slim Fit Cotton Shirt,Fashion,Men's Apparel,Levi's,2699,1536.78
+PROD0125,HRX Slim Fit Cotton Shirt,Fashion,Men's Apparel,HRX,1899,986.33
+PROD0126,Roadster Slim Fit Cotton Shirt,Fashion,Men's Apparel,Roadster,3299,1907.59
+PROD0127,Allen Solly Chino Trousers,Fashion,Men's Apparel,Allen Solly,2849,1491.93
+PROD0128,Peter England Chino Trousers,Fashion,Men's Apparel,Peter England,1299,759.94
+PROD0129,US Polo Assn Chino Trousers,Fashion,Men's Apparel,US Polo Assn,1199,714.24
+PROD0130,Levi's Chino Trousers,Fashion,Men's Apparel,Levi's,1499,902.28
+PROD0131,HRX Chino Trousers,Fashion,Men's Apparel,HRX,1349,768.2
+PROD0132,Roadster Chino Trousers,Fashion,Men's Apparel,Roadster,2199,1229.11
+PROD0133,Allen Solly Polo T-Shirt,Fashion,Men's Apparel,Allen Solly,1499,904.96
+PROD0134,Peter England Polo T-Shirt,Fashion,Men's Apparel,Peter England,2249,1129.86
+PROD0135,US Polo Assn Polo T-Shirt,Fashion,Men's Apparel,US Polo Assn,2399,1296.98
+PROD0136,Levi's Polo T-Shirt,Fashion,Men's Apparel,Levi's,1699,927.03
+PROD0137,HRX Polo T-Shirt,Fashion,Men's Apparel,HRX,2549,1476.71
+PROD0138,Roadster Polo T-Shirt,Fashion,Men's Apparel,Roadster,3349,2066.14
+PROD0139,Allen Solly Denim Jeans,Fashion,Men's Apparel,Allen Solly,1549,747.41
+PROD0140,Peter England Denim Jeans,Fashion,Men's Apparel,Peter England,2949,1805.36
+PROD0141,US Polo Assn Denim Jeans,Fashion,Men's Apparel,US Polo Assn,1649,863.65
+PROD0142,Levi's Denim Jeans,Fashion,Men's Apparel,Levi's,2199,1075.74
+PROD0143,HRX Denim Jeans,FASHION,Men's Apparel,HRX,2899,1529.68
+PROD0144,Roadster Denim Jeans,Fashion,Men's Apparel,Roadster,2349,1128.03
+PROD0145,Allen Solly Hooded Sweatshirt,Fashion,Men's Apparel,Allen Solly,2049,1268.95
+PROD0146,Peter England Hooded Sweatshirt,Fashion,Men's Apparel,Peter England,2749,1502.71
+PROD0147,US Polo Assn Hooded Sweatshirt,Fashion,Men's Apparel,US Polo Assn,3049,1698.14
+PROD0148,Levi's Hooded Sweatshirt,Fashion,Men's Apparel,Levi's,1049,554.05
+PROD0149,HRX Hooded Sweatshirt,Fashion,Men's Apparel,HRX,3249,1973.2
+PROD0150,Roadster Hooded Sweatshirt,Fashion,Men's Apparel,Roadster,1149,675.62
+PROD0151,Biba Printed Anarkali Kurta,Fashion,Women's Ethnic & Western,Biba,1449,747.06
+PROD0152,Fabindia Printed Anarkali Kurta,Fashion,Women's Ethnic & Western,Fabindia,1149,519.71
+PROD0153,W Printed Anarkali Kurta,Fashion,Women's Ethnic & Western,W,1599,947.47
+PROD0154,Aurelia Printed Anarkali Kurta,Fashion,Women's Ethnic & Western,Aurelia,2349,1241.64
+PROD0155,Zara Printed Anarkali Kurta,Fashion,Women's Ethnic & Western,Zara,4699,2384.68
+PROD0156,Vero Moda Printed Anarkali Kurta,Fashion,Women's Ethnic & Western,Vero Moda,5399,2915.54
+PROD0157,Biba Cotton Kurti Set,Fashion,Women's Ethnic & Western,Biba,1249,578.74
+PROD0158,Fabindia Cotton Kurti Set,Fashion,Women's Ethnic & Western,Fabindia,3499,1831.24
+PROD0159,W Cotton Kurti Set,Fashion,Women's Ethnic & Western,W,2899,1657.75
+PROD0160,Aurelia Cotton Kurti Set,Fashion,Women's Ethnic & Western,Aurelia,2549,1404.93
+PROD0161,Zara Cotton Kurti Set,Fashion,Women's Ethnic & Western,Zara,"₹2,499.00",1395.98
+PROD0162,Vero Moda Cotton Kurti Set,Fashion,Women's Ethnic & Western,Vero Moda,3149,1534.74
+PROD0163,Biba A-Line Midi Dress,Fashion,Women's Ethnic & Western,Biba,5299,3086.01
+PROD0164,Fabindia A-Line Midi Dress,Fashion,Women's Ethnic & Western,Fabindia,4899,2686.2
+PROD0165,W A-Line Midi Dress,Fashion,Women's Ethnic & Western,W,3249,1893.0
+PROD0166,Aurelia A-Line Midi Dress,Fashion,Women's Ethnic & Western,Aurelia,1449,692.17
+PROD0167,Zara A-Line Midi Dress,Fashion,Women's Ethnic & Western,Zara,3199,1803.59
+PROD0168,Vero Moda A-Line Midi Dress,Fashion,Women's Ethnic & Western,Vero Moda,5149,2423.14
+PROD0169,Biba Silk Blend Saree,Fashion,Women's Ethnic & Western,Biba,2599,1480.58
+PROD0170,Fabindia Silk Blend Saree,Fashion,Women's Ethnic & Western,Fabindia,2449,1214.85
+PROD0171,W Silk Blend Saree,Fashion,Women's Ethnic & Western,W,2349,1241.87
+PROD0172,Aurelia Silk Blend Saree,Fashion,Women's Ethnic & Western,Aurelia,5249,2407.28
+PROD0173,Zara Silk Blend Saree,Fashion,Women's Ethnic & Western,Zara,2949,1371.47
+PROD0174,Vero Moda Silk Blend Saree,fashion,Women's Ethnic & Western,Vero Moda,2599,1371.53
+PROD0175,Biba High-Rise Trousers,Fashion,Women's Ethnic & Western,Biba,1799,1012.76
+PROD0176,Fabindia High-Rise Trousers,Fashion,Women's Ethnic & Western,Fabindia,"₹4,049.00",1956.19
+PROD0177,W High-Rise Trousers,Fashion,Women's Ethnic & Western,W,3499,1763.42
+PROD0178,Aurelia High-Rise Trousers,Fashion,Women's Ethnic & Western,Aurelia,2249,1045.41
+PROD0179,Zara High-Rise Trousers,Fashion,Women's Ethnic & Western,Zara,4049,1901.09
+PROD0180,Vero Moda High-Rise Trousers,Fashion,Women's Ethnic & Western,Vero Moda,4449,2356.66
+PROD0181,Nike Running Shoes,Fashion,Footwear,Nike,4999,3201.75
+PROD0182,Puma Running Shoes,Fashion,Footwear,Puma,3149,1814.2
+PROD0183,Adidas Running Shoes,Fashion,Footwear,Adidas,1949,1062.26
+PROD0184,Campus Running Shoes,Fashion,Footwear,Campus,3199,1700.37
+PROD0185,Bata Running Shoes,Fashion,Footwear,Bata,5949,3701.17
+PROD0186,Skechers Running Shoes,Fashion,Footwear,Skechers,949,617.46
+PROD0187,Nike Casual Sneakers,Fashion,Footwear,Nike,1399,866.21
+PROD0188,Puma Casual Sneakers,Fashion,Footwear,Puma,1049,623.88
+PROD0189,Adidas Casual Sneakers,Fashion,Footwear,Adidas,4449,2448.52
+PROD0190,Campus Casual Sneakers,Fashion,Footwear,Campus,6349,4166.58
+PROD0191,Bata Casual Sneakers,Fashion,Footwear,Bata,6899,4000.76
+PROD0192,Skechers Casual Sneakers,Fashion,Footwear,Skechers,4899,3079.07
+PROD0193,Nike Formal Leather Loafers,Fashion,Footwear,Nike,3799,2324.26
+PROD0194,Puma Formal Leather Loafers,Fashion,Footwear,Puma,3349,2038.41
+PROD0195,Adidas Formal Leather Loafers,FASHION,Footwear,Adidas,1899,1165.79
+PROD0196,Campus Formal Leather Loafers,Fashion,Footwear,Campus,"₹5,399.00",3357.94
+PROD0197,Bata Formal Leather Loafers,Fashion,Footwear,Bata,5449,3241.49
+PROD0198,Skechers Formal Leather Loafers,Fashion,Footwear,Skechers,6849,4174.37
+PROD0199,Nike Walking Slip-Ons,Fashion,Footwear,Nike,6799,4439.49
+PROD0200,Puma Walking Slip-Ons,Fashion,Footwear,Puma,1499,934.81
+PROD0201,Adidas Walking Slip-Ons,Fashion,Footwear,Adidas,6299,3510.75
+PROD0202,Campus Walking Slip-Ons,Fashion,Footwear,Campus,2549,1679.67
+PROD0203,Bata Walking Slip-Ons,Fashion,Footwear,Bata,5899,3188.64
+PROD0204,Skechers Walking Slip-Ons,Fashion,Footwear,Skechers,2499,1641.02
+PROD0205,Nike Sports Sandals,Fashion,Footwear,Nike,6799,4133.08
+PROD0206,Puma Sports Sandals,Fashion,Footwear,Puma,2299,1206.04
+PROD0207,Adidas Sports Sandals,Fashion,Footwear,Adidas,5449,3468.47
+PROD0208,Campus Sports Sandals,Fashion,Footwear,Campus,"₹3,699.00",2223.0
+PROD0209,Bata Sports Sandals,Fashion,Footwear,Bata,3299,1865.89
+PROD0210,Skechers Sports Sandals,Fashion,Footwear,Skechers,1699,1016.47
+PROD0211,Titan Analog Chronograph Watch,Fashion,Watches & Bags,Titan,5399,3005.02
+PROD0212,Fastrack Analog Chronograph Watch,Fashion,Watches & Bags,Fastrack,2349,1233.87
+PROD0213,Wildcraft Analog Chronograph Watch,Fashion,Watches & Bags,Wildcraft,5549,2808.96
+PROD0214,American Tourister Analog Chronograph Watch,Fashion,Watches & Bags,American Tourister,4049,2076.13
+PROD0215,Fossil Analog Chronograph Watch,Fashion,Watches & Bags,Fossil,1949,982.97
+PROD0216,Titan Laptop Backpack 30L,Fashion,Watches & Bags,Titan,7249,4239.44
+PROD0217,Fastrack Laptop Backpack 30L,Fashion,Watches & Bags,Fastrack,1799,952.07
+PROD0218,Wildcraft Laptop Backpack 30L,Fashion,Watches & Bags,Wildcraft,4499,2497.05
+PROD0219,American Tourister Laptop Backpack 30L,Fashion,Watches & Bags,American Tourister,4599,2832.97
+PROD0220,Fossil Laptop Backpack 30L,Fashion,Watches & Bags,Fossil,1799,902.75
+PROD0221,Titan Cabin Trolley Bag,Fashion,Watches & Bags,Titan,3199,1862.91
+PROD0222,Fastrack Cabin Trolley Bag,Fashion,Watches & Bags,Fastrack,5649,3010.54
+PROD0223,Wildcraft Cabin Trolley Bag,Fashion,Watches & Bags,Wildcraft,3349,1791.52
+PROD0224,American Tourister Cabin Trolley Bag,Fashion,Watches & Bags,American Tourister,2199,1159.71
+PROD0225,Fossil Cabin Trolley Bag,Fashion,Watches & Bags,Fossil,8249,4244.22
+PROD0226,Titan Leather Crossbody Bag,fashion,Watches & Bags,Titan,1549,891.13
+PROD0227,Fastrack Leather Crossbody Bag,fashion,Watches & Bags,Fastrack,8149,4327.88
+PROD0228,Wildcraft Leather Crossbody Bag,Fashion,Watches & Bags,Wildcraft,"₹8,049.00",4367.87
+PROD0229,American Tourister Leather Crossbody Bag,Fashion,Watches & Bags,American Tourister,7849,5031.15
+PROD0230,Fossil Leather Crossbody Bag,Fashion,Watches & Bags,Fossil,2749,1488.38
+PROD0231,Titan Analog Chronograph Watch (V2),Fashion,Watches & Bags,Titan,7549,4699.75
+PROD0232,Fastrack Analog Chronograph Watch (V2),Fashion,Watches & Bags,Fastrack,7499,4617.39
+PROD0233,Wildcraft Analog Chronograph Watch (V2),Fashion,Watches & Bags,Wildcraft,6399,3662.41
+PROD0234,American Tourister Analog Chronograph Watch (V2),Fashion,Watches & Bags,American Tourister,7199,4211.9
+PROD0235,Fossil Analog Chronograph Watch (V2),Fashion,Watches & Bags,Fossil,2799,1474.07
+PROD0236,Titan Laptop Backpack 30L (V2),Fashion,Watches & Bags,Titan,8449,4700.76
+PROD0237,Fastrack Laptop Backpack 30L (V2),Fashion,Watches & Bags,Fastrack,7949,5140.6
+PROD0238,Wildcraft Laptop Backpack 30L (V2),Fashion,Watches & Bags,Wildcraft,5449,3226.79
+PROD0239,American Tourister Laptop Backpack 30L (V2),Fashion,Watches & Bags,American Tourister,6749,4054.07
+PROD0240,Fossil Laptop Backpack 30L (V2),Fashion,Watches & Bags,Fossil,1299,752.26
+PROD0241,Prestige Non-Stick Cookware Set,Home & Kitchen,Cookware & Dining,Prestige,3149,1968.45
+PROD0242,Pigeon Non-Stick Cookware Set,Home & Kitchen,Cookware & Dining,Pigeon,4249,2464.52
+PROD0243,Hawkins Non-Stick Cookware Set,Home & Kitchen,Cookware & Dining,Hawkins,3949,2674.39
+PROD0244,Milton Non-Stick Cookware Set,Home & Kitchen,Cookware & Dining,Milton,4749,2968.39
+PROD0245,Borosil Non-Stick Cookware Set,Home & Kitchen,Cookware & Dining,Borosil,4549,3010.54
+PROD0246,Prestige Stainless Steel Pressure Cooker,Home & Kitchen,Cookware & Dining,Prestige,1149,717.61
+PROD0247,Pigeon Stainless Steel Pressure Cooker,Home & Kitchen,Cookware & Dining,Pigeon,1099,657.41
+PROD0248,Hawkins Stainless Steel Pressure Cooker,home & kitchen,Cookware & Dining,Hawkins,3399,2236.66
+PROD0249,Milton Stainless Steel Pressure Cooker,Home & Kitchen,Cookware & Dining,Milton,1099,748.01
+PROD0250,Borosil Stainless Steel Pressure Cooker,Home & Kitchen,Cookware & Dining,Borosil,1749,1247.98
+PROD0251,Prestige Thermosteel Flask 1L,Home & Kitchen,Cookware & Dining,Prestige,1149,729.39
+PROD0252,Pigeon Thermosteel Flask 1L,Home & Kitchen,Cookware & Dining,Pigeon,649,424.22
+PROD0253,Hawkins Thermosteel Flask 1L,Home & Kitchen,Cookware & Dining,Hawkins,3199,2192.84
+PROD0254,Milton Thermosteel Flask 1L,Home & Kitchen,Cookware & Dining,Milton,4999,3279.0
+PROD0255,Borosil Thermosteel Flask 1L,Home & Kitchen,Cookware & Dining,Borosil,3899,2685.83
+PROD0256,Prestige Glass Lunchbox Set,Home & Kitchen,Cookware & Dining,Prestige,649,460.63
+PROD0257,Pigeon Glass Lunchbox Set,Home & Kitchen,Cookware & Dining,Pigeon,1799,1218.71
+PROD0258,Hawkins Glass Lunchbox Set,Home & Kitchen,Cookware & Dining,Hawkins,1349,908.06
+PROD0259,Milton Glass Lunchbox Set,Home & Kitchen,Cookware & Dining,Milton,1049,625.11
+PROD0260,Borosil Glass Lunchbox Set,Home & Kitchen,Cookware & Dining,Borosil,1849,1141.99
+PROD0261,Prestige Non-Stick Cookware Set (V2),Home & Kitchen,Cookware & Dining,Prestige,4599,2708.67
+PROD0262,Pigeon Non-Stick Cookware Set (V2),Home & Kitchen,Cookware & Dining,Pigeon,3049,2055.99
+PROD0263,Hawkins Non-Stick Cookware Set (V2),Home & Kitchen,Cookware & Dining,Hawkins,4599,2685.19
+PROD0264,Milton Non-Stick Cookware Set (V2),Home & Kitchen,Cookware & Dining,Milton,3899,2491.45
+PROD0265,Borosil Non-Stick Cookware Set (V2),Home & Kitchen,Cookware & Dining,Borosil,1249,789.67
+PROD0266,Prestige Stainless Steel Pressure Cooker (V2),Home & Kitchen,Cookware & Dining,Prestige,1549,1076.6
+PROD0267,Pigeon Stainless Steel Pressure Cooker (V2),Home & Kitchen,Cookware & Dining,Pigeon,2299,1526.6
+PROD0268,Hawkins Stainless Steel Pressure Cooker (V2),Home & Kitchen,Cookware & Dining,Hawkins,2799,1864.43
+PROD0269,Milton Stainless Steel Pressure Cooker (V2),Home & Kitchen,Cookware & Dining,Milton,649,423.52
+PROD0270,Borosil Stainless Steel Pressure Cooker (V2),Home & Kitchen,Cookware & Dining,Borosil,1849,1178.3
+PROD0271,Bombay Dyeing Cotton Bedsheet King Size,Home & Kitchen,Bedding & Bath,Bombay Dyeing,3049,1864.28
+PROD0272,Spaces Cotton Bedsheet King Size,Home & Kitchen,Bedding & Bath,Spaces,5649,3225.93
+PROD0273,Wakefit Cotton Bedsheet King Size,Home & Kitchen,Bedding & Bath,Wakefit,5249,3064.77
+PROD0274,Sleepwell Cotton Bedsheet King Size,Home & Kitchen,Bedding & Bath,Sleepwell,5799,3387.87
+PROD0275,Bombay Dyeing Memory Foam Pillow,Home & Kitchen,Bedding & Bath,Bombay Dyeing,749,449.17
+PROD0276,Spaces Memory Foam Pillow,Home & Kitchen,Bedding & Bath,Spaces,3999,2211.64
+PROD0277,Wakefit Memory Foam Pillow,Home & Kitchen,Bedding & Bath,Wakefit,3649,2304.85
+PROD0278,Sleepwell Memory Foam Pillow,Home & Kitchen,Bedding & Bath,Sleepwell,3249,1979.5
+PROD0279,Bombay Dyeing Microfiber Bath Towel Set,Home & Kitchen,Bedding & Bath,Bombay Dyeing,3899,2449.45
+PROD0280,Spaces Microfiber Bath Towel Set,home & kitchen,Bedding & Bath,Spaces,2549,1388.42
+PROD0281,Wakefit Microfiber Bath Towel Set,Home & Kitchen,Bedding & Bath,Wakefit,3499,1953.21
+PROD0282,Sleepwell Microfiber Bath Towel Set,Home & Kitchen,Bedding & Bath,Sleepwell,6249,3516.95
+PROD0283,Bombay Dyeing Orthopedic Mattress Topper,Home & Kitchen,Bedding & Bath,Bombay Dyeing,2949,1876.17
+PROD0284,Spaces Orthopedic Mattress Topper,Home & Kitchen,Bedding & Bath,Spaces,5349,3135.12
+PROD0285,Wakefit Orthopedic Mattress Topper,Home & Kitchen,Bedding & Bath,Wakefit,2499,1406.83
+PROD0286,Sleepwell Orthopedic Mattress Topper,Home & Kitchen,Bedding & Bath,Sleepwell,3999,2264.6
+PROD0287,Bombay Dyeing Cotton Bedsheet King Size (V2),Home & Kitchen,Bedding & Bath,Bombay Dyeing,3599,2110.81
+PROD0288,Spaces Cotton Bedsheet King Size (V2),Home & Kitchen,Bedding & Bath,Spaces,2749,1700.23
+PROD0289,Wakefit Cotton Bedsheet King Size (V2),Home & Kitchen,Bedding & Bath,Wakefit,"₹4,849.00",2977.76
+PROD0290,Sleepwell Cotton Bedsheet King Size (V2),Home & Kitchen,Bedding & Bath,Sleepwell,2999,1872.05
+PROD0291,Bombay Dyeing Memory Foam Pillow (V2),Home & Kitchen,Bedding & Bath,Bombay Dyeing,5299,2970.88
+PROD0292,Spaces Memory Foam Pillow (V2),Home & Kitchen,Bedding & Bath,Spaces,"₹1,549.00",894.77
+PROD0293,Wakefit Memory Foam Pillow (V2),Home & Kitchen,Bedding & Bath,Wakefit,2049,1292.4
+PROD0294,Sleepwell Memory Foam Pillow (V2),Home & Kitchen,Bedding & Bath,Sleepwell,1699,1076.06
+PROD0295,Bombay Dyeing Microfiber Bath Towel Set (V2),Home & Kitchen,Bedding & Bath,Bombay Dyeing,2949,1842.7
+PROD0296,Spaces Microfiber Bath Towel Set (V2),Home & Kitchen,Bedding & Bath,Spaces,1799,1051.78
+PROD0297,Wakefit Microfiber Bath Towel Set (V2),Home & Kitchen,Bedding & Bath,Wakefit,5299,3222.07
+PROD0298,Sleepwell Microfiber Bath Towel Set (V2),Home & Kitchen,Bedding & Bath,Sleepwell,649,381.71
+PROD0299,Bombay Dyeing Orthopedic Mattress Topper (V2),Home & Kitchen,Bedding & Bath,Bombay Dyeing,5499,3224.52
+PROD0300,Spaces Orthopedic Mattress Topper (V2),Home & Kitchen,Bedding & Bath,Spaces,5599,3687.55
+PROD0301,Philips Smart LED Bulb Pack,Home & Kitchen,Home Decor & Lighting,Philips,1099,654.26
+PROD0302,Wipro Smart LED Bulb Pack,Home & Kitchen,Home Decor & Lighting,Wipro,1549,1013.55
+PROD0303,Home Centre Smart LED Bulb Pack,Home & Kitchen,Home Decor & Lighting,Home Centre,3249,2038.86
+PROD0304,Solimo Smart LED Bulb Pack,Home & Kitchen,Home Decor & Lighting,Solimo,2999,1662.82
+PROD0305,Philips Table Lamp,Home & Kitchen,Home Decor & Lighting,Philips,499,277.83
+PROD0306,Wipro Table Lamp,Home & Kitchen,Home Decor & Lighting,Wipro,2649,1533.82
+PROD0307,Home Centre Table Lamp,Home & Kitchen,Home Decor & Lighting,Home Centre,949,623.54
+PROD0308,Solimo Table Lamp,Home & Kitchen,Home Decor & Lighting,Solimo,1849,1220.61
+PROD0309,Philips Blackout Curtain Pair,Home & Kitchen,Home Decor & Lighting,Philips,2599,1462.34
+PROD0310,Wipro Blackout Curtain Pair,Home & Kitchen,Home Decor & Lighting,Wipro,3349,2145.28
+PROD0311,Home Centre Blackout Curtain Pair,HOME & KITCHEN,Home Decor & Lighting,Home Centre,1999,1310.07
+PROD0312,Solimo Blackout Curtain Pair,Home & Kitchen,Home Decor & Lighting,Solimo,1449,933.22
+PROD0313,Philips Wall Clock Minimalist,Home & Kitchen,Home Decor & Lighting,Philips,1999,1290.59
+PROD0314,Wipro Wall Clock Minimalist,Home & Kitchen,Home Decor & Lighting,Wipro,449,289.83
+PROD0315,Home Centre Wall Clock Minimalist,Home & Kitchen,Home Decor & Lighting,Home Centre,799,539.22
+PROD0316,Solimo Wall Clock Minimalist,home & kitchen,Home Decor & Lighting,Solimo,"₹1,849.00",1103.17
+PROD0317,Philips Smart LED Bulb Pack (V2),Home & Kitchen,Home Decor & Lighting,Philips,3199,2089.62
+PROD0318,Wipro Smart LED Bulb Pack (V2),Home & Kitchen,Home Decor & Lighting,Wipro,649,379.89
+PROD0319,Home Centre Smart LED Bulb Pack (V2),Home & Kitchen,Home Decor & Lighting,Home Centre,1999,1121.55
+PROD0320,Solimo Smart LED Bulb Pack (V2),Home & Kitchen,Home Decor & Lighting,Solimo,1849,1048.71
+PROD0321,Philips Table Lamp (V2),Home & Kitchen,Home Decor & Lighting,Philips,599,329.92
+PROD0322,Wipro Table Lamp (V2),Home & Kitchen,Home Decor & Lighting,Wipro,1699,963.81
+PROD0323,Home Centre Table Lamp (V2),Home & Kitchen,Home Decor & Lighting,Home Centre,499,327.16
+PROD0324,Solimo Table Lamp (V2),Home & Kitchen,Home Decor & Lighting,Solimo,2199,1490.97
+PROD0325,Philips Blackout Curtain Pair (V2),Home & Kitchen,Home Decor & Lighting,Philips,2149,1385.65
+PROD0326,Wipro Blackout Curtain Pair (V2),Home & Kitchen,Home Decor & Lighting,Wipro,2049,1193.88
+PROD0327,Home Centre Blackout Curtain Pair (V2),Home & Kitchen,Home Decor & Lighting,Home Centre,2349,1369.79
+PROD0328,Solimo Blackout Curtain Pair (V2),Home & Kitchen,Home Decor & Lighting,Solimo,1499,879.68
+PROD0329,Philips Wall Clock Minimalist (V2),Home & Kitchen,Home Decor & Lighting,Philips,2049,1257.93
+PROD0330,Wipro Wall Clock Minimalist (V2),Home & Kitchen,Home Decor & Lighting,Wipro,2349,1443.48
+PROD0331,Minimalist Vitamin C Face Serum,Beauty & Personal Care,Skincare,Minimalist,799,428.07
+PROD0332,Mamaearth Vitamin C Face Serum,Beauty & Personal Care,Skincare,Mamaearth,999,537.98
+PROD0333,Cetaphil Vitamin C Face Serum,Beauty & Personal Care,Skincare,Cetaphil,249,142.24
+PROD0334,Dot & Key Vitamin C Face Serum,Beauty & Personal Care,Skincare,Dot & Key,1349,622.58
+PROD0335,Garnier Vitamin C Face Serum,Beauty & Personal Care,Skincare,Garnier,1449,749.74
+PROD0336,Minimalist Niacinamide Moisturizer,beauty & personal care,Skincare,Minimalist,599,263.67
+PROD0337,Mamaearth Niacinamide Moisturizer,Beauty & Personal Care,Skincare,Mamaearth,999,452.41
+PROD0338,Cetaphil Niacinamide Moisturizer,Beauty & Personal Care,Skincare,Cetaphil,699,329.82
+PROD0339,Dot & Key Niacinamide Moisturizer,Beauty & Personal Care,Skincare,Dot & Key,1199,584.97
+PROD0340,Garnier Niacinamide Moisturizer,Beauty & Personal Care,Skincare,Garnier,549,254.49
+PROD0341,Minimalist SPF 50 Sunscreen Gel,Beauty & Personal Care,Skincare,Minimalist,849,402.79
+PROD0342,Mamaearth SPF 50 Sunscreen Gel,Beauty & Personal Care,Skincare,Mamaearth,949,536.28
+PROD0343,Cetaphil SPF 50 Sunscreen Gel,Beauty & Personal Care,Skincare,Cetaphil,799,421.03
+PROD0344,Dot & Key SPF 50 Sunscreen Gel,Beauty & Personal Care,Skincare,Dot & Key,1399,647.49
+PROD0345,Garnier SPF 50 Sunscreen Gel,Beauty & Personal Care,Skincare,Garnier,649,320.97
+PROD0346,Minimalist Gentle Face Cleanser,Beauty & Personal Care,Skincare,Minimalist,799,390.02
+PROD0347,Mamaearth Gentle Face Cleanser,Beauty & Personal Care,Skincare,Mamaearth,799,417.85
+PROD0348,Cetaphil Gentle Face Cleanser,Beauty & Personal Care,Skincare,Cetaphil,1199,535.97
+PROD0349,Dot & Key Gentle Face Cleanser,BEAUTY & PERSONAL CARE,Skincare,Dot & Key,299,172.52
+PROD0350,Garnier Gentle Face Cleanser,Beauty & Personal Care,Skincare,Garnier,899,430.49
+PROD0351,Minimalist Vitamin C Face Serum (V2),Beauty & Personal Care,Skincare,Minimalist,1399,754.38
+PROD0352,Mamaearth Vitamin C Face Serum (V2),Beauty & Personal Care,Skincare,Mamaearth,849,394.13
+PROD0353,Cetaphil Vitamin C Face Serum (V2),Beauty & Personal Care,Skincare,Cetaphil,699,398.99
+PROD0354,Dot & Key Vitamin C Face Serum (V2),Beauty & Personal Care,Skincare,Dot & Key,1299,704.91
+PROD0355,Garnier Vitamin C Face Serum (V2),Beauty & Personal Care,Skincare,Garnier,1499,816.29
+PROD0356,Minimalist Niacinamide Moisturizer (V2),Beauty & Personal Care,Skincare,Minimalist,1049,471.95
+PROD0357,Mamaearth Niacinamide Moisturizer (V2),Beauty & Personal Care,Skincare,Mamaearth,599,311.67
+PROD0358,Cetaphil Niacinamide Moisturizer (V2),Beauty & Personal Care,Skincare,Cetaphil,799,403.94
+PROD0359,Dot & Key Niacinamide Moisturizer (V2),Beauty & Personal Care,Skincare,Dot & Key,699,353.23
+PROD0360,Garnier Niacinamide Moisturizer (V2),Beauty & Personal Care,Skincare,Garnier,1049,563.89
+PROD0361,Philips Beard Trimmer Pro,Beauty & Personal Care,Haircare & Grooming,Philips,1999,1221.37
+PROD0362,L'Oreal Beard Trimmer Pro,Beauty & Personal Care,Haircare & Grooming,L'Oreal,1049,659.86
+PROD0363,Beardo Beard Trimmer Pro,Beauty & Personal Care,Haircare & Grooming,Beardo,2649,1536.43
+PROD0364,TRESemme Beard Trimmer Pro,Beauty & Personal Care,Haircare & Grooming,TRESemme,1099,600.12
+PROD0365,Havells Beard Trimmer Pro,Beauty & Personal Care,Haircare & Grooming,Havells,1299,741.28
+PROD0366,Philips Keratin Repair Shampoo,Beauty & Personal Care,Haircare & Grooming,Philips,1299,781.98
+PROD0367,L'Oreal Keratin Repair Shampoo,Beauty & Personal Care,Haircare & Grooming,L'Oreal,2899,1851.51
+PROD0368,Beardo Keratin Repair Shampoo,Beauty & Personal Care,Haircare & Grooming,Beardo,1199,655.72
+PROD0369,TRESemme Keratin Repair Shampoo,Beauty & Personal Care,Haircare & Grooming,TRESemme,1549,883.72
+PROD0370,Havells Keratin Repair Shampoo,Beauty & Personal Care,Haircare & Grooming,Havells,1899,1012.68
+PROD0371,Philips Hair Dryer 1600W,Beauty & Personal Care,Haircare & Grooming,Philips,599,378.32
+PROD0372,L'Oreal Hair Dryer 1600W,Beauty & Personal Care,Haircare & Grooming,L'Oreal,1249,719.44
+PROD0373,Beardo Hair Dryer 1600W,Beauty & Personal Care,Haircare & Grooming,Beardo,2499,1595.24
+PROD0374,TRESemme Hair Dryer 1600W,Beauty & Personal Care,Haircare & Grooming,TRESemme,1999,1185.27
+PROD0375,Havells Hair Dryer 1600W,Beauty & Personal Care,Haircare & Grooming,Havells,1549,868.06
+PROD0376,Philips Argan Hair Serum,Beauty & Personal Care,Haircare & Grooming,Philips,949,580.01
+PROD0377,L'Oreal Argan Hair Serum,Beauty & Personal Care,Haircare & Grooming,L'Oreal,2399,1255.93
+PROD0378,Beardo Argan Hair Serum,Beauty & Personal Care,Haircare & Grooming,Beardo,1049,578.92
+PROD0379,TRESemme Argan Hair Serum,Beauty & Personal Care,Haircare & Grooming,TRESemme,1699,945.59
+PROD0380,Havells Argan Hair Serum,Beauty & Personal Care,Haircare & Grooming,Havells,2649,1473.62
+PROD0381,Philips Beard Trimmer Pro (V2),Beauty & Personal Care,Haircare & Grooming,Philips,2649,1520.24
+PROD0382,L'Oreal Beard Trimmer Pro (V2),Beauty & Personal Care,Haircare & Grooming,L'Oreal,499,308.25
+PROD0383,Beardo Beard Trimmer Pro (V2),Beauty & Personal Care,Haircare & Grooming,Beardo,2049,1202.57
+PROD0384,TRESemme Beard Trimmer Pro (V2),Beauty & Personal Care,Haircare & Grooming,TRESemme,1599,857.18
+PROD0385,Havells Beard Trimmer Pro (V2),Beauty & Personal Care,Haircare & Grooming,Havells,1999,1073.94
+PROD0386,Philips Keratin Repair Shampoo (V2),Beauty & Personal Care,Haircare & Grooming,Philips,₹449.00,228.93
+PROD0387,L'Oreal Keratin Repair Shampoo (V2),Beauty & Personal Care,Haircare & Grooming,L'Oreal,1299,702.08
+PROD0388,Beardo Keratin Repair Shampoo (V2),Beauty & Personal Care,Haircare & Grooming,Beardo,1449,884.76
+PROD0389,TRESemme Keratin Repair Shampoo (V2),Beauty & Personal Care,Haircare & Grooming,TRESemme,1799,1129.56
+PROD0390,Havells Keratin Repair Shampoo (V2),Beauty & Personal Care,Haircare & Grooming,Havells,499,299.91
+PROD0391,Lakme Matte Liquid Lipstick,Beauty & Personal Care,Makeup & Fragrances,Lakme,1249,656.51
+PROD0392,Maybelline Matte Liquid Lipstick,Beauty & Personal Care,Makeup & Fragrances,Maybelline,2499,1389.6
+PROD0393,Sugar Matte Liquid Lipstick,Beauty & Personal Care,Makeup & Fragrances,Sugar,2199,1101.0
+PROD0394,Fogg Matte Liquid Lipstick,Beauty & Personal Care,Makeup & Fragrances,Fogg,1949,843.4
+PROD0395,Titan Skinn Matte Liquid Lipstick,Beauty & Personal Care,Makeup & Fragrances,Titan Skinn,1599,783.87
+PROD0396,Lakme Compact Foundation,Beauty & Personal Care,Makeup & Fragrances,Lakme,1699,719.98
+PROD0397,Maybelline Compact Foundation,Beauty & Personal Care,Makeup & Fragrances,Maybelline,499,239.91
+PROD0398,Sugar Compact Foundation,Beauty & Personal Care,Makeup & Fragrances,Sugar,1349,600.69
+PROD0399,Fogg Compact Foundation,BEAUTY & PERSONAL CARE,Makeup & Fragrances,Fogg,549,258.17
+PROD0400,Titan Skinn Compact Foundation,Beauty & Personal Care,Makeup & Fragrances,Titan Skinn,949,430.34
+PROD0401,Lakme Eau De Parfum 100ml,Beauty & Personal Care,Makeup & Fragrances,Lakme,449,198.68
+PROD0402,Maybelline Eau De Parfum 100ml,Beauty & Personal Care,Makeup & Fragrances,Maybelline,299,130.41
+PROD0403,Sugar Eau De Parfum 100ml,Beauty & Personal Care,Makeup & Fragrances,Sugar,1349,580.73
+PROD0404,Fogg Eau De Parfum 100ml,beauty & personal care,Makeup & Fragrances,Fogg,299,128.87
+PROD0405,Titan Skinn Eau De Parfum 100ml,Beauty & Personal Care,Makeup & Fragrances,Titan Skinn,1499,825.52
+PROD0406,Lakme Waterproof Mascara,Beauty & Personal Care,Makeup & Fragrances,Lakme,"₹2,449.00",1275.09
+PROD0407,Maybelline Waterproof Mascara,Beauty & Personal Care,Makeup & Fragrances,Maybelline,699,384.85
+PROD0408,Sugar Waterproof Mascara,Beauty & Personal Care,Makeup & Fragrances,Sugar,1449,674.33
+PROD0409,Fogg Waterproof Mascara,Beauty & Personal Care,Makeup & Fragrances,Fogg,949,439.12
+PROD0410,Titan Skinn Waterproof Mascara,Beauty & Personal Care,Makeup & Fragrances,Titan Skinn,2149,1066.8
+PROD0411,Lakme Matte Liquid Lipstick (V2),Beauty & Personal Care,Makeup & Fragrances,Lakme,2399,1307.61
+PROD0412,Maybelline Matte Liquid Lipstick (V2),Beauty & Personal Care,Makeup & Fragrances,Maybelline,"₹1,899.00",867.61
+PROD0413,Sugar Matte Liquid Lipstick (V2),Beauty & Personal Care,Makeup & Fragrances,Sugar,1549,837.18
+PROD0414,Fogg Matte Liquid Lipstick (V2),Beauty & Personal Care,Makeup & Fragrances,Fogg,1499,804.76
+PROD0415,Titan Skinn Matte Liquid Lipstick (V2),Beauty & Personal Care,Makeup & Fragrances,Titan Skinn,499,241.66
+PROD0416,Lakme Compact Foundation (V2),beauty & personal care,Makeup & Fragrances,Lakme,1649,738.06
+PROD0417,Maybelline Compact Foundation (V2),Beauty & Personal Care,Makeup & Fragrances,Maybelline,749,321.7
+PROD0418,Sugar Compact Foundation (V2),Beauty & Personal Care,Makeup & Fragrances,Sugar,1549,727.57
+PROD0419,Fogg Compact Foundation (V2),Beauty & Personal Care,Makeup & Fragrances,Fogg,649,290.68
+PROD0420,Titan Skinn Compact Foundation (V2),Beauty & Personal Care,Makeup & Fragrances,Titan Skinn,1749,934.16
+PROD0421,Philips Mixer Grinder 750W,Appliances,Kitchen Appliances,Philips,4999,3906.18
+PROD0422,Bajaj Mixer Grinder 750W,Appliances,Kitchen Appliances,Bajaj,8999,6493.37
+PROD0423,Preethi Mixer Grinder 750W,Appliances,Kitchen Appliances,Preethi,5749,4492.47
+PROD0424,Wonderchef Mixer Grinder 750W,Appliances,Kitchen Appliances,Wonderchef,4799,3807.84
+PROD0425,Morphy Richards Mixer Grinder 750W,Appliances,Kitchen Appliances,Morphy Richards,7199,5540.87
+PROD0426,Philips Digital Air Fryer 4.5L,Appliances,Kitchen Appliances,Philips,"₹5,449.00",4443.54
+PROD0427,Bajaj Digital Air Fryer 4.5L,Appliances,Kitchen Appliances,Bajaj,1699,1356.72
+PROD0428,Preethi Digital Air Fryer 4.5L,Appliances,Kitchen Appliances,Preethi,4499,3492.18
+PROD0429,Wonderchef Digital Air Fryer 4.5L,Appliances,Kitchen Appliances,Wonderchef,7799,5787.23
+PROD0430,Morphy Richards Digital Air Fryer 4.5L,Appliances,Kitchen Appliances,Morphy Richards,6049,4941.14
+PROD0431,Philips Electric Kettle 1.5L,Appliances,Kitchen Appliances,Philips,5399,3895.44
+PROD0432,Bajaj Electric Kettle 1.5L,Appliances,Kitchen Appliances,Bajaj,4999,3823.35
+PROD0433,Preethi Electric Kettle 1.5L,Appliances,Kitchen Appliances,Preethi,1399,1110.5
+PROD0434,Wonderchef Electric Kettle 1.5L,Appliances,Kitchen Appliances,Wonderchef,5849,4290.34
+PROD0435,Morphy Richards Electric Kettle 1.5L,Appliances,Kitchen Appliances,Morphy Richards,7099,5227.42
+PROD0436,Philips Induction Cooktop,Appliances,Kitchen Appliances,Philips,7349,5566.14
+PROD0437,Bajaj Induction Cooktop,Appliances,Kitchen Appliances,Bajaj,5249,4116.09
+PROD0438,Preethi Induction Cooktop,Appliances,Kitchen Appliances,Preethi,7449,5784.39
+PROD0439,Wonderchef Induction Cooktop,Appliances,Kitchen Appliances,Wonderchef,5299,3815.86
+PROD0440,Morphy Richards Induction Cooktop,Appliances,Kitchen Appliances,Morphy Richards,3249,2526.44
+PROD0441,Philips Mixer Grinder 750W (V2),Appliances,Kitchen Appliances,Philips,1649,1296.74
+PROD0442,Bajaj Mixer Grinder 750W (V2),Appliances,Kitchen Appliances,Bajaj,8149,6462.86
+PROD0443,Preethi Mixer Grinder 750W (V2),Appliances,Kitchen Appliances,Preethi,7699,5899.88
+PROD0444,Wonderchef Mixer Grinder 750W (V2),Appliances,Kitchen Appliances,Wonderchef,5349,3860.58
+PROD0445,Morphy Richards Mixer Grinder 750W (V2),Appliances,Kitchen Appliances,Morphy Richards,4749,3749.77
+PROD0446,Philips Digital Air Fryer 4.5L (V2),Appliances,Kitchen Appliances,Philips,6149,4733.57
+PROD0447,Bajaj Digital Air Fryer 4.5L (V2),Appliances,Kitchen Appliances,Bajaj,4799,3506.88
+PROD0448,Preethi Digital Air Fryer 4.5L (V2),Appliances,Kitchen Appliances,Preethi,"₹6,899.00",5369.15
+PROD0449,Wonderchef Digital Air Fryer 4.5L (V2),Appliances,Kitchen Appliances,Wonderchef,2449,1990.36
+PROD0450,Morphy Richards Digital Air Fryer 4.5L (V2),Appliances,Kitchen Appliances,Morphy Richards,2999,2166.47
+PROD0451,LG Robotic Vacuum Cleaner,APPLIANCES,Cooling & Cleaning,LG,4199,3192.27
+PROD0452,Whirlpool Robotic Vacuum Cleaner,Appliances,Cooling & Cleaning,Whirlpool,16399,13297.5
+PROD0453,Samsung Robotic Vacuum Cleaner,Appliances,Cooling & Cleaning,Samsung,"₹21,449.00",17797.37
+PROD0454,Dyson Robotic Vacuum Cleaner,Appliances,Cooling & Cleaning,Dyson,2799,2357.58
+PROD0455,Eureka Forbes Robotic Vacuum Cleaner,Appliances,Cooling & Cleaning,Eureka Forbes,20299,16279.17
+PROD0456,LG Air Purifier HEPA,Appliances,Cooling & Cleaning,LG,12499,9801.48
+PROD0457,Whirlpool Air Purifier HEPA,Appliances,Cooling & Cleaning,Whirlpool,12799,10403.14
+PROD0458,Samsung Air Purifier HEPA,Appliances,Cooling & Cleaning,Samsung,23049,18504.53
+PROD0459,Dyson Air Purifier HEPA,Appliances,Cooling & Cleaning,Dyson,16749,13339.21
+PROD0460,Eureka Forbes Air Purifier HEPA,Appliances,Cooling & Cleaning,Eureka Forbes,7949,6042.51
+PROD0461,LG Steam Iron 1800W,Appliances,Cooling & Cleaning,LG,2449,2028.22
+PROD0462,Whirlpool Steam Iron 1800W,Appliances,Cooling & Cleaning,Whirlpool,9599,7315.17
+PROD0463,Samsung Steam Iron 1800W,Appliances,Cooling & Cleaning,Samsung,15599,12830.58
+PROD0464,Dyson Steam Iron 1800W,Appliances,Cooling & Cleaning,Dyson,8999,7659.71
+PROD0465,Eureka Forbes Steam Iron 1800W,Appliances,Cooling & Cleaning,Eureka Forbes,2249,1898.82
+PROD0466,LG Microwave Oven 20L,Appliances,Cooling & Cleaning,LG,12299,10222.15
+PROD0467,Whirlpool Microwave Oven 20L,appliances,Cooling & Cleaning,Whirlpool,24649,20512.89
+PROD0468,Samsung Microwave Oven 20L,Appliances,Cooling & Cleaning,Samsung,21099,16345.59
+PROD0469,Dyson Microwave Oven 20L,Appliances,Cooling & Cleaning,Dyson,6549,5483.6
+PROD0470,Eureka Forbes Microwave Oven 20L,Appliances,Cooling & Cleaning,Eureka Forbes,18249,13938.37
+PROD0471,LG Robotic Vacuum Cleaner (V2),Appliances,Cooling & Cleaning,LG,13949,11471.49
+PROD0472,Whirlpool Robotic Vacuum Cleaner (V2),Appliances,Cooling & Cleaning,Whirlpool,2199,1717.48
+PROD0473,Samsung Robotic Vacuum Cleaner (V2),Appliances,Cooling & Cleaning,Samsung,7499,6299.91
+PROD0474,Dyson Robotic Vacuum Cleaner (V2),Appliances,Cooling & Cleaning,Dyson,6499,5152.51
+PROD0475,Eureka Forbes Robotic Vacuum Cleaner (V2),Appliances,Cooling & Cleaning,Eureka Forbes,11199,8725.36
+PROD0476,LG Air Purifier HEPA (V2),Appliances,Cooling & Cleaning,LG,3649,2887.58
+PROD0477,Whirlpool Air Purifier HEPA (V2),Appliances,Cooling & Cleaning,Whirlpool,21899,16967.06
+PROD0478,Samsung Air Purifier HEPA (V2),Appliances,Cooling & Cleaning,Samsung,5449,4360.21
+PROD0479,Dyson Air Purifier HEPA (V2),Appliances,Cooling & Cleaning,Dyson,23949,18683.03
+PROD0480,Eureka Forbes Air Purifier HEPA (V2),Appliances,Cooling & Cleaning,Eureka Forbes,21749,16685.05
+PROD0481,Penguin India Atomic Habits Paperback,Books & Stationery,Books,Penguin India,299,196.16
+PROD0482,HarperCollins Atomic Habits Paperback,Books & Stationery,Books,HarperCollins,1049,605.11
+PROD0483,Arihant Atomic Habits Paperback,Books & Stationery,Books,Arihant,299,169.96
+PROD0484,Rupa Atomic Habits Paperback,Books & Stationery,Books,Rupa,549,307.36
+PROD0485,Jaico Atomic Habits Paperback,Books & Stationery,Books,Jaico,249,149.69
+PROD0486,Penguin India UPSC General Studies Manual,Books & Stationery,Books,Penguin India,1299,783.91
+PROD0487,HarperCollins UPSC General Studies Manual,Books & Stationery,Books,HarperCollins,349,233.25
+PROD0488,Arihant UPSC General Studies Manual,Books & Stationery,Books,Arihant,849,497.08
+PROD0489,Rupa UPSC General Studies Manual,Books & Stationery,Books,Rupa,"₹1,099.00",664.13
+PROD0490,Jaico UPSC General Studies Manual,Books & Stationery,Books,Jaico,549,366.09
+PROD0491,Penguin India Indian Polity Reference,Books & Stationery,Books,Penguin India,899,546.39
+PROD0492,HarperCollins Indian Polity Reference,Books & Stationery,Books,HarperCollins,499,277.66
+PROD0493,Arihant Indian Polity Reference,Books & Stationery,Books,Arihant,799,462.08
+PROD0494,Rupa Indian Polity Reference,Books & Stationery,Books,Rupa,849,560.22
+PROD0495,Jaico Indian Polity Reference,Books & Stationery,Books,Jaico,1199,725.57
+PROD0496,Penguin India Business Strategy Classics,Books & Stationery,Books,Penguin India,899,550.92
+PROD0497,HarperCollins Business Strategy Classics,Books & Stationery,Books,HarperCollins,1049,584.63
+PROD0498,Arihant Business Strategy Classics,Books & Stationery,Books,Arihant,549,312.6
+PROD0499,Rupa Business Strategy Classics,books & stationery,Books,Rupa,349,217.99
+PROD0500,Jaico Business Strategy Classics,Books & Stationery,Books,Jaico,1199,724.43
+PROD0501,Penguin India Atomic Habits Paperback (V2),Books & Stationery,Books,Penguin India,249,157.44
+PROD0502,HarperCollins Atomic Habits Paperback (V2),Books & Stationery,Books,HarperCollins,999,637.15
+PROD0503,Arihant Atomic Habits Paperback (V2),Books & Stationery,Books,Arihant,449,258.53
+PROD0504,Rupa Atomic Habits Paperback (V2),Books & Stationery,Books,Rupa,449,293.43
+PROD0505,Jaico Atomic Habits Paperback (V2),Books & Stationery,Books,Jaico,949,559.89
+PROD0506,Penguin India UPSC General Studies Manual (V2),Books & Stationery,Books,Penguin India,199,120.78
+PROD0507,HarperCollins UPSC General Studies Manual (V2),Books & Stationery,Books,HarperCollins,249,139.87
+PROD0508,Arihant UPSC General Studies Manual (V2),Books & Stationery,Books,Arihant,999,583.91
+PROD0509,Rupa UPSC General Studies Manual (V2),Books & Stationery,Books,Rupa,999,655.24
+PROD0510,Jaico UPSC General Studies Manual (V2),Books & Stationery,Books,Jaico,299,185.88
+PROD0511,Classmate Scientific Calculator,Books & Stationery,Office Stationery,Classmate,1449,754.81
+PROD0512,Parker Scientific Calculator,Books & Stationery,Office Stationery,Parker,699,371.79
+PROD0513,Casio Scientific Calculator,Books & Stationery,Office Stationery,Casio,349,213.2
+PROD0514,Cello Scientific Calculator,Books & Stationery,Office Stationery,Cello,949,573.21
+PROD0515,Classmate Rollerball Gift Pen,Books & Stationery,Office Stationery,Classmate,1699,1007.9
+PROD0516,Parker Rollerball Gift Pen,Books & Stationery,Office Stationery,Parker,1599,855.66
+PROD0517,Casio Rollerball Gift Pen,Books & Stationery,Office Stationery,Casio,1099,659.47
+PROD0518,Cello Rollerball Gift Pen,Books & Stationery,Office Stationery,Cello,199,110.49
+PROD0519,Classmate A4 Notebook Pack of 6,Books & Stationery,Office Stationery,Classmate,1949,1206.48
+PROD0520,Parker A4 Notebook Pack of 6,Books & Stationery,Office Stationery,Parker,1899,992.16
+PROD0521,Casio A4 Notebook Pack of 6,Books & Stationery,Office Stationery,Casio,1399,793.55
+PROD0522,Cello A4 Notebook Pack of 6,Books & Stationery,Office Stationery,Cello,1699,889.28
+PROD0523,Classmate Desk Organizer Set,Books & Stationery,Office Stationery,Classmate,1299,840.54
+PROD0524,Parker Desk Organizer Set,Books & Stationery,Office Stationery,Parker,1549,946.63
+PROD0525,Casio Desk Organizer Set,Books & Stationery,Office Stationery,Casio,1099,625.22
+PROD0526,Cello Desk Organizer Set,Books & Stationery,Office Stationery,Cello,849,538.75
+PROD0527,Classmate Scientific Calculator (V2),Books & Stationery,Office Stationery,Classmate,1149,675.59
+PROD0528,Parker Scientific Calculator (V2),Books & Stationery,Office Stationery,Parker,1949,1246.96
+PROD0529,Casio Scientific Calculator (V2),Books & Stationery,Office Stationery,Casio,"₹1,749.00",1024.46
+PROD0530,Cello Scientific Calculator (V2),Books & Stationery,Office Stationery,Cello,599,366.41
+PROD0531,Classmate Rollerball Gift Pen (V2),Books & Stationery,Office Stationery,Classmate,199,115.34
+PROD0532,Parker Rollerball Gift Pen (V2),Books & Stationery,Office Stationery,Parker,1849,1021.11
+PROD0533,Casio Rollerball Gift Pen (V2),Books & Stationery,Office Stationery,Casio,699,422.2
+PROD0534,Cello Rollerball Gift Pen (V2),Books & Stationery,Office Stationery,Cello,749,474.58
+PROD0535,Classmate A4 Notebook Pack of 6 (V2),Books & Stationery,Office Stationery,Classmate,499,277.87
+PROD0536,Parker A4 Notebook Pack of 6 (V2),Books & Stationery,Office Stationery,Parker,1249,765.02
+PROD0537,Casio A4 Notebook Pack of 6 (V2),Books & Stationery,Office Stationery,Casio,649,360.77
+PROD0538,Cello A4 Notebook Pack of 6 (V2),Books & Stationery,Office Stationery,Cello,₹349.00,217.01
+PROD0539,Classmate Desk Organizer Set (V2),BOOKS & STATIONERY,Office Stationery,Classmate,849,455.25
+PROD0540,Parker Desk Organizer Set (V2),Books & Stationery,Office Stationery,Parker,1649,1054.14
+PROD0541,Boldfit Adjustable Dumbbell Set,Sports & Fitness,Fitness Equipment,Boldfit,3499,2168.06
+PROD0542,Decathlon Adjustable Dumbbell Set,Sports & Fitness,Fitness Equipment,Decathlon,3449,2291.81
+PROD0543,Kore Adjustable Dumbbell Set,Sports & Fitness,Fitness Equipment,Kore,5399,3411.57
+PROD0544,Nivia Adjustable Dumbbell Set,Sports & Fitness,Fitness Equipment,Nivia,3199,2235.91
+PROD0545,Fitkit Adjustable Dumbbell Set,Sports & Fitness,Fitness Equipment,Fitkit,1349,932.95
+PROD0546,Boldfit Anti-Slip Yoga Mat 6mm,Sports & Fitness,Fitness Equipment,Boldfit,3649,2387.7
+PROD0547,Decathlon Anti-Slip Yoga Mat 6mm,Sports & Fitness,Fitness Equipment,Decathlon,3949,2749.78
+PROD0548,Kore Anti-Slip Yoga Mat 6mm,Sports & Fitness,Fitness Equipment,Kore,3299,2133.69
+PROD0549,Nivia Anti-Slip Yoga Mat 6mm,Sports & Fitness,Fitness Equipment,Nivia,5199,3571.37
+PROD0550,Fitkit Anti-Slip Yoga Mat 6mm,Sports & Fitness,Fitness Equipment,Fitkit,1899,1141.04
+PROD0551,Boldfit Resistance Bands Kit,Sports & Fitness,Fitness Equipment,Boldfit,699,462.33
+PROD0552,Decathlon Resistance Bands Kit,Sports & Fitness,Fitness Equipment,Decathlon,5599,3662.06
+PROD0553,Kore Resistance Bands Kit,Sports & Fitness,Fitness Equipment,Kore,3649,2509.8
+PROD0554,Nivia Resistance Bands Kit,Sports & Fitness,Fitness Equipment,Nivia,4499,2720.02
+PROD0555,Fitkit Resistance Bands Kit,Sports & Fitness,Fitness Equipment,Fitkit,2999,1847.74
+PROD0556,Boldfit Digital Skipping Rope,Sports & Fitness,Fitness Equipment,Boldfit,549,339.84
+PROD0557,Decathlon Digital Skipping Rope,Sports & Fitness,Fitness Equipment,Decathlon,5749,3552.8
+PROD0558,Kore Digital Skipping Rope,Sports & Fitness,Fitness Equipment,Kore,849,546.45
+PROD0559,Nivia Digital Skipping Rope,Sports & Fitness,Fitness Equipment,Nivia,749,533.19
+PROD0560,Fitkit Digital Skipping Rope,Sports & Fitness,Fitness Equipment,Fitkit,799,561.58
+PROD0561,Boldfit Adjustable Dumbbell Set (V2),Sports & Fitness,Fitness Equipment,Boldfit,3399,2142.75
+PROD0562,Decathlon Adjustable Dumbbell Set (V2),Sports & Fitness,Fitness Equipment,Decathlon,1249,898.29
+PROD0563,Kore Adjustable Dumbbell Set (V2),Sports & Fitness,Fitness Equipment,Kore,2749,1838.94
+PROD0564,Nivia Adjustable Dumbbell Set (V2),Sports & Fitness,Fitness Equipment,Nivia,2799,1828.1
+PROD0565,Fitkit Adjustable Dumbbell Set (V2),Sports & Fitness,Fitness Equipment,Fitkit,5849,4012.82
+PROD0566,Boldfit Anti-Slip Yoga Mat 6mm (V2),Sports & Fitness,Fitness Equipment,Boldfit,3549,2196.2
+PROD0567,Decathlon Anti-Slip Yoga Mat 6mm (V2),Sports & Fitness,Fitness Equipment,Decathlon,2799,2010.28
+PROD0568,Kore Anti-Slip Yoga Mat 6mm (V2),SPORTS & FITNESS,Fitness Equipment,Kore,2349,1492.97
+PROD0569,Nivia Anti-Slip Yoga Mat 6mm (V2),Sports & Fitness,Fitness Equipment,Nivia,1399,895.39
+PROD0570,Fitkit Anti-Slip Yoga Mat 6mm (V2),Sports & Fitness,Fitness Equipment,Fitkit,649,415.01
+PROD0571,Hero Graphite Badminton Racquet,Sports & Fitness,Outdoor & Cycling,Hero,4249,2786.01
+PROD0572,Yonex Graphite Badminton Racquet,Sports & Fitness,Outdoor & Cycling,Yonex,699,437.4
+PROD0573,Cosco Graphite Badminton Racquet,Sports & Fitness,Outdoor & Cycling,Cosco,4849,3199.2
+PROD0574,Decathlon Graphite Badminton Racquet,Sports & Fitness,Outdoor & Cycling,Decathlon,6599,4844.21
+PROD0575,Hero Football Size 5,Sports & Fitness,Outdoor & Cycling,Hero,1699,1225.11
+PROD0576,Yonex Football Size 5,Sports & Fitness,Outdoor & Cycling,Yonex,1699,1239.47
+PROD0577,Cosco Football Size 5,Sports & Fitness,Outdoor & Cycling,Cosco,7399,5165.89
+PROD0578,Decathlon Football Size 5,Sports & Fitness,Outdoor & Cycling,Decathlon,1349,882.95
+PROD0579,Hero Cycling Helmet,Sports & Fitness,Outdoor & Cycling,Hero,3249,2324.12
+PROD0580,Yonex Cycling Helmet,Sports & Fitness,Outdoor & Cycling,Yonex,7449,4754.66
+PROD0581,Cosco Cycling Helmet,Sports & Fitness,Outdoor & Cycling,Cosco,4949,3366.79
+PROD0582,Decathlon Cycling Helmet,Sports & Fitness,Outdoor & Cycling,Decathlon,1249,852.16
+PROD0583,Hero Trekking Backpack 45L,Sports & Fitness,Outdoor & Cycling,Hero,3599,2445.72
+PROD0584,Yonex Trekking Backpack 45L,Sports & Fitness,Outdoor & Cycling,Yonex,3549,2399.75
+PROD0585,Cosco Trekking Backpack 45L,Sports & Fitness,Outdoor & Cycling,Cosco,4799,3502.58
+PROD0586,Decathlon Trekking Backpack 45L,Sports & Fitness,Outdoor & Cycling,Decathlon,2049,1403.82
+PROD0587,Hero Graphite Badminton Racquet (V2),Sports & Fitness,Outdoor & Cycling,Hero,7249,4547.12
+PROD0588,Yonex Graphite Badminton Racquet (V2),Sports & Fitness,Outdoor & Cycling,Yonex,4749,3187.79
+PROD0589,Cosco Graphite Badminton Racquet (V2),SPORTS & FITNESS,Outdoor & Cycling,Cosco,4499,3172.14
+PROD0590,Decathlon Graphite Badminton Racquet (V2),Sports & Fitness,Outdoor & Cycling,Decathlon,3899,2618.62
+PROD0591,Hero Football Size 5 (V2),Sports & Fitness,Outdoor & Cycling,Hero,6999,4889.78
+PROD0592,Yonex Football Size 5 (V2),sports & fitness,Outdoor & Cycling,Yonex,2049,1479.72
+PROD0593,Cosco Football Size 5 (V2),Sports & Fitness,Outdoor & Cycling,Cosco,2899,1969.4
+PROD0594,Decathlon Football Size 5 (V2),SPORTS & FITNESS,Outdoor & Cycling,Decathlon,7899,5659.86
+PROD0595,Hero Cycling Helmet (V2),Sports & Fitness,Outdoor & Cycling,Hero,849,600.65
+PROD0596,Yonex Cycling Helmet (V2),Sports & Fitness,Outdoor & Cycling,Yonex,5049,3158.05
+PROD0597,Cosco Cycling Helmet (V2),Sports & Fitness,Outdoor & Cycling,Cosco,5549,3582.54
+PROD0598,Decathlon Cycling Helmet (V2),Sports & Fitness,Outdoor & Cycling,Decathlon,"₹5,149.00",3215.0
+PROD0599,Hero Trekking Backpack 45L (V2),Sports & Fitness,Outdoor & Cycling,Hero,4899,3226.67
+PROD0600,Yonex Trekking Backpack 45L (V2),Sports & Fitness,Outdoor & Cycling,Yonex,"₹7,899.00",5316.55
+PROD9991,Corrupted Test SKU Negative Price,Electronics,Audio & Wearables,Generic,-499.0,300.0
+PROD9992,Corrupted Test SKU Cost Exceeds Price,Fashion,Footwear,Generic,999.0,1299.0

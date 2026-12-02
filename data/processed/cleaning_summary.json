@@ -1,0 +1,121 @@
+{
+  "tables": {
+    "customers": {
+      "raw_profile": {
+        "rows": 18085,
+        "columns": 7,
+        "missing_cells": 236,
+        "missing_by_col": {
+          "age_group": 140,
+          "city": 96
+        },
+        "exact_duplicate_rows": 85
+      },
+      "actions": [
+        "Removed 85 duplicate customer records on customer_id.",
+        "Standardized 280 city alias variants (e.g., Bangalore->Bengaluru, Bombay->Mumbai) and imputed 95 missing cities via state mode.",
+        "Imputed 140 missing age_group values with modal cohort '25-34'.",
+        "Standardized 450 non-ISO registration_date strings to YYYY-MM-DD."
+      ],
+      "clean_rows": 18000
+    },
+    "products": {
+      "raw_profile": {
+        "rows": 602,
+        "columns": 7,
+        "missing_cells": 0,
+        "missing_by_col": {},
+        "exact_duplicate_rows": 0
+      },
+      "actions": [
+        "Removed 0 duplicate product records.",
+        "Parsed 24 currency-formatted selling_price strings and 0 cost_price strings.",
+        "Normalized 30 inconsistent category casing/typo values.",
+        "Removed 2 invalid SKU records violating price > 0 and cost_price < selling_price."
+      ],
+      "clean_rows": 600
+    },
+    "orders": {
+      "raw_profile": {
+        "rows": 65152,
+        "columns": 6,
+        "missing_cells": 0,
+        "missing_by_col": {},
+        "exact_duplicate_rows": 150
+      },
+      "actions": [
+        "Removed 150 duplicate order rows.",
+        "Standardized 340 payment_method variants and 150 order_status casing variants.",
+        "Cleaned 220 currency-formatted total_amount values and 600 non-ISO order_date strings.",
+        "Removed 1 invalid order records (negative/null amount or date) and 1 orphan customer_id orders."
+      ],
+      "clean_rows": 65000
+    },
+    "order_items": {
+      "raw_profile": {
+        "rows": 101767,
+        "columns": 6,
+        "missing_cells": 323,
+        "missing_by_col": {
+          "discount": 323
+        },
+        "exact_duplicate_rows": 210
+      },
+      "actions": [
+        "Removed 210 duplicate order_item rows.",
+        "Imputed 320 missing discount values as 0.00 INR.",
+        "Removed 1 invalid line items (quantity <= 0 or price <= 0). Outlier check (99.9th pct = 3): removed 2 extreme quantity anomalies [999, 500].",
+        "Removed 1 orphan order_items referencing missing order_id or product_id."
+      ],
+      "clean_rows": 101553
+    },
+    "payments": {
+      "raw_profile": {
+        "rows": 67847,
+        "columns": 5,
+        "missing_cells": 110,
+        "missing_by_col": {
+          "payment_status": 110
+        },
+        "exact_duplicate_rows": 90
+      },
+      "actions": [
+        "Removed 90 duplicate payment records.",
+        "Normalized 140 payment_method strings, imputed 110 missing payment_status entries from order_status, and removed 0 orphan payment records."
+      ],
+      "clean_rows": 67757
+    },
+    "deliveries": {
+      "raw_profile": {
+        "rows": 65060,
+        "columns": 6,
+        "missing_cells": 10423,
+        "missing_by_col": {
+          "dispatch_date": 4158,
+          "actual_delivery_date": 6265
+        },
+        "exact_duplicate_rows": 60
+      },
+      "actions": [
+        "Removed 60 duplicate delivery rows.",
+        "Removed 0 orphan delivery rows and repaired 25 chronological inversions (actual_delivery_date < dispatch_date)."
+      ],
+      "clean_rows": 65000
+    },
+    "returns": {
+      "raw_profile": {
+        "rows": 7889,
+        "columns": 5,
+        "missing_cells": 0,
+        "missing_by_col": {},
+        "exact_duplicate_rows": 45
+      },
+      "actions": [
+        "Removed 46 duplicate return rows.",
+        "Standardized 150 return_date formats, removed 1 orphan returns, and dropped 0 chronologically invalid returns (return_date < order_date)."
+      ],
+      "clean_rows": 7842
+    }
+  },
+  "order_total_mismatches": 254
+}

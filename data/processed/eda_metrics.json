@@ -1,0 +1,1817 @@
+{
+  "kpis": {
+    "total_customers_registered": 18000,
+    "ordering_customers": 17049,
+    "active_customers": 16799,
+    "total_products": 600,
+    "total_orders": 65000,
+    "active_orders": 59488,
+    "cancelled_orders": 5512,
+    "overall_cancellation_rate_pct": 8.48,
+    "total_revenue_inr": 767684715.3,
+    "total_refunds_inr": 54946267.9,
+    "net_retained_revenue_inr": 712738447.4,
+    "total_gross_profit_inr": 123834474.03,
+    "net_profit_after_returns_inr": 113192301.83,
+    "gross_margin_pct": 16.13,
+    "overall_aov_inr": 12904.87,
+    "rev_2024_inr": 236031680.7,
+    "rev_2025_inr": 531653034.6,
+    "yoy_growth_pct": 125.25,
+    "festive_daily_rev_inr": 1618349.57,
+    "non_festive_daily_rev_inr": 936364.64,
+    "weekend_daily_rev_inr": 1144904.3,
+    "weekday_daily_rev_inr": 1012513.62,
+    "item_return_rate_pct": 8.54,
+    "order_return_rate_pct": 12.82,
+    "avg_delivery_days": 3.36,
+    "on_time_delivery_pct": 85.89,
+    "delayed_delivery_pct": 14.11
+  },
+  "statistical_tests": {
+    "cod_cancel_rate_pct": 17.71,
+    "prepaid_cancel_rate_pct": 5.95,
+    "cod_vs_prepaid_chi2": 1951.75,
+    "cod_vs_prepaid_pvalue": 0.0,
+    "discount_vs_margin_pearson_r": -0.4546,
+    "discount_vs_margin_pvalue": 0.0,
+    "ontime_item_return_rate_pct": 8.29,
+    "delayed_item_return_rate_pct": 10.06,
+    "delayed_vs_ontime_return_chi2": 44.82,
+    "delayed_vs_ontime_return_pvalue": 2.15820286104113e-11
+  },
+  "monthly_sales": [
+    {
+      "order_month": "2024-01",
+      "orders": 1166,
+      "revenue": 14426148.6,
+      "aov": 12372.34,
+      "mom_growth_pct": NaN
+    },
+    {
+      "order_month": "2024-02",
+      "orders": 908,
+      "revenue": 11778931.15,
+      "aov": 12972.39,
+      "mom_growth_pct": -18.35
+    },
+    {
+      "order_month": "2024-03",
+      "orders": 1211,
+      "revenue": 14971176.65,
+      "aov": 12362.66,
+      "mom_growth_pct": 27.1
+    },
+    {
+      "order_month": "2024-04",
+      "orders": 1035,
+      "revenue": 14711613.65,
+      "aov": 14214.12,
+      "mom_growth_pct": -1.73
+    },
+    {
+      "order_month": "2024-05",
+      "orders": 1259,
+      "revenue": 16305669.05,
+      "aov": 12951.29,
+      "mom_growth_pct": 10.84
+    },
+    {
+      "order_month": "2024-06",
+      "orders": 1405,
+      "revenue": 19166664.35,
+      "aov": 13641.75,
+      "mom_growth_pct": 17.55
+    },
+    {
+      "order_month": "2024-07",
+      "orders": 1536,
+      "revenue": 20251896.45,
+      "aov": 13184.83,
+      "mom_growth_pct": 5.66
+    },
+    {
+      "order_month": "2024-08",
+      "orders": 1519,
+      "revenue": 20038746.3,
+      "aov": 13192.06,
+      "mom_growth_pct": -1.05
+    },
+    {
+      "order_month": "2024-09",
+      "orders": 1509,
+      "revenue": 18582979.45,
+      "aov": 12314.76,
+      "mom_growth_pct": -7.26
+    },
+    {
+      "order_month": "2024-10",
+      "orders": 2727,
+      "revenue": 33740312.05,
+      "aov": 12372.69,
+      "mom_growth_pct": 81.57
+    },
+    {
+      "order_month": "2024-11",
+      "orders": 2156,
+      "revenue": 25537161.8,
+      "aov": 11844.69,
+      "mom_growth_pct": -24.31
+    },
+    {
+      "order_month": "2024-12",
+      "orders": 2040,
+      "revenue": 26520381.2,
+      "aov": 13000.19,
+      "mom_growth_pct": 3.85
+    },
+    {
+      "order_month": "2025-01",
+      "orders": 2346,
+      "revenue": 30022761.65,
+      "aov": 12797.43,
+      "mom_growth_pct": 13.21
+    },
+    {
+      "order_month": "2025-02",
+      "orders": 1801,
+      "revenue": 25921819.65,
+      "aov": 14393.01,
+      "mom_growth_pct": -13.66
+    },
+    {
+      "order_month": "2025-03",
+      "orders": 2366,
+      "revenue": 31113595.35,
+      "aov": 13150.29,
+      "mom_growth_pct": 20.03
+    },
+    {
+      "order_month": "2025-04",
+      "orders": 2126,
+      "revenue": 27423934.65,
+      "aov": 12899.31,
+      "mom_growth_pct": -11.86
+    },
+    {
+      "order_month": "2025-05",
+      "orders": 2653,
+      "revenue": 36309021.8,
+      "aov": 13686.02,
+      "mom_growth_pct": 32.4
+    },
+    {
+      "order_month": "2025-06",
+      "orders": 2863,
+      "revenue": 37628286.7,
+      "aov": 13142.96,
+      "mom_growth_pct": 3.63
+    },
+    {
+      "order_month": "2025-07",
+      "orders": 3193,
+      "revenue": 43251494.05,
+      "aov": 13545.72,
+      "mom_growth_pct": 14.94
+    },
+    {
+      "order_month": "2025-08",
+      "orders": 3429,
+      "revenue": 45084243.65,
+      "aov": 13147.93,
+      "mom_growth_pct": 4.24
+    },
+    {
+      "order_month": "2025-09",
+      "orders": 3393,
+      "revenue": 43158058.35,
+      "aov": 12719.73,
+      "mom_growth_pct": -4.27
+    },
+    {
+      "order_month": "2025-10",
+      "orders": 5867,
+      "revenue": 74628864.25,
+      "aov": 12720.11,
+      "mom_growth_pct": 72.92
+    },
+    {
+      "order_month": "2025-11",
+      "orders": 5494,
+      "revenue": 63532309.85,
+      "aov": 11563.94,
+      "mom_growth_pct": -14.87
+    },
+    {
+      "order_month": "2025-12",
+      "orders": 5486,
+      "revenue": 73578644.65,
+      "aov": 13412.08,
+      "mom_growth_pct": 15.81
+    }
+  ],
+  "buyer_split": [
+    {
+      "buyer_type": "One-Time Buyer",
+      "customers": 2835,
+      "orders": 2835,
+      "revenue": 37909249.2,
+      "avg_clv": 13371.87,
+      "revenue_share_pct": 4.94,
+      "customer_share_pct": 16.88
+    },
+    {
+      "buyer_type": "Repeat Customer",
+      "customers": 13964,
+      "orders": 56653,
+      "revenue": 729775466.1,
+      "avg_clv": 52261.2,
+      "revenue_share_pct": 95.06,
+      "customer_share_pct": 83.12
+    }
+  ],
+  "rfm_summary": [
+    {
+      "rfm_segment": "Champions",
+      "customers": 3962,
+      "avg_recency": 31.95,
+      "avg_frequency": 5.84,
+      "avg_clv": 88237.04,
+      "total_revenue": 349595152.3,
+      "revenue_share_pct": 45.54
+    },
+    {
+      "rfm_segment": "Loyal Customers",
+      "customers": 4044,
+      "avg_recency": 133.28,
+      "avg_frequency": 4.69,
+      "avg_clv": 51106.01,
+      "total_revenue": 206672705.7,
+      "revenue_share_pct": 26.92
+    },
+    {
+      "rfm_segment": "Potential Loyalists",
+      "customers": 3040,
+      "avg_recency": 37.06,
+      "avg_frequency": 2.09,
+      "avg_clv": 27299.5,
+      "total_revenue": 82990467.75,
+      "revenue_share_pct": 10.81
+    },
+    {
+      "rfm_segment": "At Risk High-Value",
+      "customers": 819,
+      "avg_recency": 346.44,
+      "avg_frequency": 2.11,
+      "avg_clv": 59146.16,
+      "total_revenue": 48440706.7,
+      "revenue_share_pct": 6.31
+    },
+    {
+      "rfm_segment": "Hibernating / Low Engagement",
+      "customers": 3633,
+      "avg_recency": 291.84,
+      "avg_frequency": 1.64,
+      "avg_clv": 11307.61,
+      "total_revenue": 41080560.85,
+      "revenue_share_pct": 5.35
+    },
+    {
+      "rfm_segment": "Need Attention",
+      "customers": 1301,
+      "avg_recency": 126.15,
+      "avg_frequency": 2.59,
+      "avg_clv": 29904.01,
+      "total_revenue": 38905122.0,
+      "revenue_share_pct": 5.07
+    }
+  ],
+  "segment_clv": [
+    {
+      "customer_segment": "Prime Member",
+      "active_customers": 3943,
+      "avg_frequency": 5.32,
+      "avg_clv": 67403.77,
+      "total_revenue": 265773056.15
+    },
+    {
+      "customer_segment": "Affluent",
+      "active_customers": 1978,
+      "avg_frequency": 4.75,
+      "avg_clv": 62529.0,
+      "total_revenue": 123682359.7
+    },
+    {
+      "customer_segment": "Value Seeker",
+      "active_customers": 5312,
+      "avg_frequency": 3.01,
+      "avg_clv": 39057.38,
+      "total_revenue": 207472784.45
+    },
+    {
+      "customer_segment": "Mass Market",
+      "active_customers": 5566,
+      "avg_frequency": 2.36,
+      "avg_clv": 30678.5,
+      "total_revenue": 170756515.0
+    }
+  ],
+  "cohort_retention_pct": {
+    "2024-01": {
+      "0": 100.0,
+      "1": 11.46,
+      "2": 13.12,
+      "3": 10.44,
+      "4": 13.68,
+      "5": 13.22,
+      "6": 13.68
+    },
+    "2024-02": {
+      "0": 100.0,
+      "1": 13.1,
+      "2": 10.43,
+      "3": 10.43,
+      "4": 12.43,
+      "5": 13.24,
+      "6": 13.77
+    },
+    "2024-03": {
+      "0": 100.0,
+      "1": 9.38,
+      "2": 11.64,
+      "3": 11.86,
+      "4": 12.2,
+      "5": 11.64,
+      "6": 9.72
+    },
+    "2024-04": {
+      "0": 100.0,
+      "1": 9.68,
+      "2": 10.38,
+      "3": 13.46,
+      "4": 13.32,
+      "5": 10.8,
+      "6": 17.25
+    },
+    "2024-05": {
+      "0": 100.0,
+      "1": 12.42,
+      "2": 13.7,
+      "3": 12.04,
+      "4": 10.88,
+      "5": 21.38,
+      "6": 18.44
+    },
+    "2024-06": {
+      "0": 100.0,
+      "1": 14.13,
+      "2": 14.37,
+      "3": 12.39,
+      "4": 19.33,
+      "5": 13.38,
+      "6": 14.0
+    },
+    "2024-07": {
+      "0": 100.0,
+      "1": 11.56,
+      "2": 11.04,
+      "3": 18.92,
+      "4": 15.64,
+      "5": 12.09,
+      "6": 14.32
+    },
+    "2024-08": {
+      "0": 100.0,
+      "1": 10.52,
+      "2": 21.48,
+      "3": 14.81,
+      "4": 14.07,
+      "5": 14.07,
+      "6": 10.96
+    },
+    "2024-09": {
+      "0": 100.0,
+      "1": 19.04,
+      "2": 18.59,
+      "3": 13.79,
+      "4": 17.69,
+      "5": 10.64,
+      "6": 13.19
+    },
+    "2024-10": {
+      "0": 100.0,
+      "1": 16.65,
+      "2": 12.91,
+      "3": 14.78,
+      "4": 11.53,
+      "5": 11.92,
+      "6": 12.41
+    },
+    "2024-11": {
+      "0": 100.0,
+      "1": 14.46,
+      "2": 20.27,
+      "3": 12.97,
+      "4": 15.2,
+      "5": 12.37,
+      "6": 14.01
+    },
+    "2024-12": {
+      "0": 100.0,
+      "1": 13.33,
+      "2": 11.21,
+      "3": 15.0,
+      "4": 13.48,
+      "5": 13.03,
+      "6": 15.3
+    }
+  },
+  "category_performance": [
+    {
+      "category": "Electronics",
+      "orders": 16334,
+      "units_sold": 21383,
+      "net_revenue": 528631067.5,
+      "gross_profit": 50124396.45,
+      "total_discount": 56313049.5,
+      "margin_pct": 9.48,
+      "revenue_share_pct": 68.86
+    },
+    {
+      "category": "Fashion",
+      "orders": 23731,
+      "units_sold": 32624,
+      "net_revenue": 109377981.3,
+      "gross_profit": 39980509.41,
+      "total_discount": 13140044.7,
+      "margin_pct": 36.55,
+      "revenue_share_pct": 14.25
+    },
+    {
+      "category": "Appliances",
+      "orders": 4614,
+      "units_sold": 5554,
+      "net_revenue": 42776602.95,
+      "gross_profit": 5578061.74,
+      "total_discount": 4646993.05,
+      "margin_pct": 13.04,
+      "revenue_share_pct": 5.57
+    },
+    {
+      "category": "Home & Kitchen",
+      "orders": 11356,
+      "units_sold": 14387,
+      "net_revenue": 33844127.2,
+      "gross_profit": 10491269.12,
+      "total_discount": 4123635.8,
+      "margin_pct": 31.0,
+      "revenue_share_pct": 4.41
+    },
+    {
+      "category": "Beauty & Personal Care",
+      "orders": 16402,
+      "units_sold": 21540,
+      "net_revenue": 24568445.45,
+      "gross_profit": 9983951.81,
+      "total_discount": 2964064.55,
+      "margin_pct": 40.64,
+      "revenue_share_pct": 3.2
+    },
+    {
+      "category": "Sports & Fitness",
+      "orders": 5293,
+      "units_sold": 6510,
+      "net_revenue": 21378352.1,
+      "gross_profit": 5259117.73,
+      "total_discount": 2601387.9,
+      "margin_pct": 24.6,
+      "revenue_share_pct": 2.78
+    },
+    {
+      "category": "Books & Stationery",
+      "orders": 6953,
+      "units_sold": 8597,
+      "net_revenue": 7108138.8,
+      "gross_profit": 2417167.77,
+      "total_discount": 835514.2,
+      "margin_pct": 34.01,
+      "revenue_share_pct": 0.93
+    }
+  ],
+  "top_10_products": [
+    {
+      "product_id": "PROD0006",
+      "product_name": "Vivo 5G Smartphone 128GB",
+      "category": "Electronics",
+      "subcategory": "Smartphones",
+      "brand": "Vivo",
+      "units_sold": 271,
+      "line_items": 230,
+      "returned_items": 10,
+      "net_revenue": 18476797.65,
+      "gross_profit": 815632.8,
+      "refund_loss": 971087.0,
+      "margin_pct": 4.41,
+      "return_rate_pct": 4.35
+    },
+    {
+      "product_id": "PROD0021",
+      "product_name": "Realme Nord CE Lite",
+      "category": "Electronics",
+      "subcategory": "Smartphones",
+      "brand": "Realme",
+      "units_sold": 249,
+      "line_items": 214,
+      "returned_items": 14,
+      "net_revenue": 17917609.05,
+      "gross_profit": 406522.2,
+      "refund_loss": 1122080.85,
+      "margin_pct": 2.27,
+      "return_rate_pct": 6.54
+    },
+    {
+      "product_id": "PROD0004",
+      "product_name": "OnePlus 5G Smartphone 128GB",
+      "category": "Electronics",
+      "subcategory": "Smartphones",
+      "brand": "OnePlus",
+      "units_sold": 267,
+      "line_items": 228,
+      "returned_items": 15,
+      "net_revenue": 17420158.05,
+      "gross_profit": 1007718.78,
+      "refund_loss": 1029585.7,
+      "margin_pct": 5.78,
+      "return_rate_pct": 6.58
+    },
+    {
+      "product_id": "PROD0051",
+      "product_name": "Dell Mechanical Keyboard",
+      "category": "Electronics",
+      "subcategory": "Laptops & Accessories",
+      "brand": "Dell",
+      "units_sold": 308,
+      "line_items": 266,
+      "returned_items": 10,
+      "net_revenue": 16057631.7,
+      "gross_profit": 2441770.98,
+      "refund_loss": 576990.0,
+      "margin_pct": 15.21,
+      "return_rate_pct": 3.76
+    },
+    {
+      "product_id": "PROD0028",
+      "product_name": "OnePlus Ultra 5G",
+      "category": "Electronics",
+      "subcategory": "Smartphones",
+      "brand": "OnePlus",
+      "units_sold": 243,
+      "line_items": 200,
+      "returned_items": 15,
+      "net_revenue": 14068621.2,
+      "gross_profit": 1290040.95,
+      "refund_loss": 1205606.25,
+      "margin_pct": 9.17,
+      "return_rate_pct": 7.5
+    },
+    {
+      "product_id": "PROD0042",
+      "product_name": "Acer Gaming Laptop RTX",
+      "category": "Electronics",
+      "subcategory": "Laptops & Accessories",
+      "brand": "Acer",
+      "units_sold": 250,
+      "line_items": 220,
+      "returned_items": 10,
+      "net_revenue": 13854510.45,
+      "gross_profit": 2115865.45,
+      "refund_loss": 555291.0,
+      "margin_pct": 15.27,
+      "return_rate_pct": 4.55
+    },
+    {
+      "product_id": "PROD0015",
+      "product_name": "Realme Note Series 5G",
+      "category": "Electronics",
+      "subcategory": "Smartphones",
+      "brand": "Realme",
+      "units_sold": 213,
+      "line_items": 179,
+      "returned_items": 16,
+      "net_revenue": 13345460.7,
+      "gross_profit": 118439.73,
+      "refund_loss": 1120934.1,
+      "margin_pct": 0.89,
+      "return_rate_pct": 8.94
+    },
+    {
+      "product_id": "PROD0008",
+      "product_name": "Xiaomi Pro Max 256GB",
+      "category": "Electronics",
+      "subcategory": "Smartphones",
+      "brand": "Xiaomi",
+      "units_sold": 258,
+      "line_items": 209,
+      "returned_items": 11,
+      "net_revenue": 13256102.25,
+      "gross_profit": 1043460.69,
+      "refund_loss": 766346.4,
+      "margin_pct": 7.87,
+      "return_rate_pct": 5.26
+    },
+    {
+      "product_id": "PROD0053",
+      "product_name": "Logitech Mechanical Keyboard",
+      "category": "Electronics",
+      "subcategory": "Laptops & Accessories",
+      "brand": "Logitech",
+      "units_sold": 256,
+      "line_items": 207,
+      "returned_items": 12,
+      "net_revenue": 13178319.0,
+      "gross_profit": 1490976.92,
+      "refund_loss": 861439.9,
+      "margin_pct": 11.31,
+      "return_rate_pct": 5.8
+    },
+    {
+      "product_id": "PROD0035",
+      "product_name": "Logitech Thin & Light Laptop i5",
+      "category": "Electronics",
+      "subcategory": "Laptops & Accessories",
+      "brand": "Logitech",
+      "units_sold": 283,
+      "line_items": 241,
+      "returned_items": 14,
+      "net_revenue": 12256327.95,
+      "gross_profit": 863526.2,
+      "refund_loss": 686123.25,
+      "margin_pct": 7.05,
+      "return_rate_pct": 5.81
+    }
+  ],
+  "bottom_10_products": [
+    {
+      "product_id": "PROD0501",
+      "product_name": "Penguin India Atomic Habits Paperback (V2)",
+      "category": "Books & Stationery",
+      "subcategory": "Books",
+      "brand": "Penguin India",
+      "units_sold": 55,
+      "line_items": 47,
+      "returned_items": 1,
+      "net_revenue": 12275.7,
+      "gross_profit": 3616.5,
+      "refund_loss": 186.75,
+      "margin_pct": 29.46,
+      "return_rate_pct": 2.13
+    },
+    {
+      "product_id": "PROD0506",
+      "product_name": "Penguin India UPSC General Studies Manual (V2)",
+      "category": "Books & Stationery",
+      "subcategory": "Books",
+      "brand": "Penguin India",
+      "units_sold": 79,
+      "line_items": 66,
+      "returned_items": 1,
+      "net_revenue": 14357.85,
+      "gross_profit": 4816.23,
+      "refund_loss": 378.1,
+      "margin_pct": 33.54,
+      "return_rate_pct": 1.52
+    },
+    {
+      "product_id": "PROD0507",
+      "product_name": "HarperCollins UPSC General Studies Manual (V2)",
+      "category": "Books & Stationery",
+      "subcategory": "Books",
+      "brand": "HarperCollins",
+      "units_sold": 74,
+      "line_items": 66,
+      "returned_items": 1,
+      "net_revenue": 16359.3,
+      "gross_profit": 6008.92,
+      "refund_loss": 199.2,
+      "margin_pct": 36.73,
+      "return_rate_pct": 1.52
+    },
+    {
+      "product_id": "PROD0485",
+      "product_name": "Jaico Atomic Habits Paperback",
+      "category": "Books & Stationery",
+      "subcategory": "Books",
+      "brand": "Jaico",
+      "units_sold": 78,
+      "line_items": 66,
+      "returned_items": 0,
+      "net_revenue": 17355.3,
+      "gross_profit": 5679.48,
+      "refund_loss": 0.0,
+      "margin_pct": 32.72,
+      "return_rate_pct": 0.0
+    },
+    {
+      "product_id": "PROD0513",
+      "product_name": "Casio Scientific Calculator",
+      "category": "Books & Stationery",
+      "subcategory": "Office Stationery",
+      "brand": "Casio",
+      "units_sold": 58,
+      "line_items": 49,
+      "returned_items": 0,
+      "net_revenue": 18235.25,
+      "gross_profit": 5869.65,
+      "refund_loss": 0.0,
+      "margin_pct": 32.19,
+      "return_rate_pct": 0.0
+    },
+    {
+      "product_id": "PROD0538",
+      "product_name": "Cello A4 Notebook Pack of 6 (V2)",
+      "category": "Books & Stationery",
+      "subcategory": "Office Stationery",
+      "brand": "Cello",
+      "units_sold": 63,
+      "line_items": 55,
+      "returned_items": 0,
+      "net_revenue": 19369.5,
+      "gross_profit": 5697.87,
+      "refund_loss": 0.0,
+      "margin_pct": 29.42,
+      "return_rate_pct": 0.0
+    },
+    {
+      "product_id": "PROD0559",
+      "product_name": "Nivia Digital Skipping Rope",
+      "category": "Sports & Fitness",
+      "subcategory": "Fitness Equipment",
+      "brand": "Nivia",
+      "units_sold": 33,
+      "line_items": 28,
+      "returned_items": 0,
+      "net_revenue": 21758.45,
+      "gross_profit": 4163.18,
+      "refund_loss": 0.0,
+      "margin_pct": 19.13,
+      "return_rate_pct": 0.0
+    },
+    {
+      "product_id": "PROD0531",
+      "product_name": "Classmate Rollerball Gift Pen (V2)",
+      "category": "Books & Stationery",
+      "subcategory": "Office Stationery",
+      "brand": "Classmate",
+      "units_sold": 163,
+      "line_items": 142,
+      "returned_items": 3,
+      "net_revenue": 28934.6,
+      "gross_profit": 10134.18,
+      "refund_loss": 527.35,
+      "margin_pct": 35.02,
+      "return_rate_pct": 2.11
+    },
+    {
+      "product_id": "PROD0404",
+      "product_name": "Fogg Eau De Parfum 100ml",
+      "category": "Beauty & Personal Care",
+      "subcategory": "Makeup & Fragrances",
+      "brand": "Fogg",
+      "units_sold": 118,
+      "line_items": 95,
+      "returned_items": 4,
+      "net_revenue": 30647.5,
+      "gross_profit": 15440.84,
+      "refund_loss": 956.8,
+      "margin_pct": 50.38,
+      "return_rate_pct": 4.21
+    },
+    {
+      "product_id": "PROD0537",
+      "product_name": "Casio A4 Notebook Pack of 6 (V2)",
+      "category": "Books & Stationery",
+      "subcategory": "Office Stationery",
+      "brand": "Casio",
+      "units_sold": 56,
+      "line_items": 50,
+      "returned_items": 0,
+      "net_revenue": 32774.5,
+      "gross_profit": 12571.38,
+      "refund_loss": 0.0,
+      "margin_pct": 38.36,
+      "return_rate_pct": 0.0
+    }
+  ],
+  "high_return_star_products": [
+    {
+      "product_id": "PROD0201",
+      "product_name": "Adidas Walking Slip-Ons",
+      "category": "Fashion",
+      "subcategory": "Footwear",
+      "brand": "Adidas",
+      "units_sold": 424,
+      "line_items": 345,
+      "returned_items": 67,
+      "net_revenue": 2372203.4,
+      "gross_profit": 883645.4,
+      "refund_loss": 451323.35,
+      "margin_pct": 37.25,
+      "return_rate_pct": 19.42
+    },
+    {
+      "product_id": "PROD0199",
+      "product_name": "Nike Walking Slip-Ons",
+      "category": "Fashion",
+      "subcategory": "Footwear",
+      "brand": "Nike",
+      "units_sold": 407,
+      "line_items": 369,
+      "returned_items": 64,
+      "net_revenue": 2462257.85,
+      "gross_profit": 655385.42,
+      "refund_loss": 398421.4,
+      "margin_pct": 26.62,
+      "return_rate_pct": 17.34
+    },
+    {
+      "product_id": "PROD0203",
+      "product_name": "Bata Walking Slip-Ons",
+      "category": "Fashion",
+      "subcategory": "Footwear",
+      "brand": "Bata",
+      "units_sold": 386,
+      "line_items": 319,
+      "returned_items": 63,
+      "net_revenue": 2041643.9,
+      "gross_profit": 810828.86,
+      "refund_loss": 390218.85,
+      "margin_pct": 39.71,
+      "return_rate_pct": 19.75
+    },
+    {
+      "product_id": "PROD0191",
+      "product_name": "Bata Casual Sneakers",
+      "category": "Fashion",
+      "subcategory": "Footwear",
+      "brand": "Bata",
+      "units_sold": 384,
+      "line_items": 315,
+      "returned_items": 55,
+      "net_revenue": 2381534.8,
+      "gross_profit": 845242.96,
+      "refund_loss": 385999.05,
+      "margin_pct": 35.49,
+      "return_rate_pct": 17.46
+    },
+    {
+      "product_id": "PROD0185",
+      "product_name": "Bata Running Shoes",
+      "category": "Fashion",
+      "subcategory": "Footwear",
+      "brand": "Bata",
+      "units_sold": 351,
+      "line_items": 302,
+      "returned_items": 58,
+      "net_revenue": 1852518.6,
+      "gross_profit": 553407.93,
+      "refund_loss": 354262.95,
+      "margin_pct": 29.87,
+      "return_rate_pct": 19.21
+    },
+    {
+      "product_id": "PROD0205",
+      "product_name": "Nike Sports Sandals",
+      "category": "Fashion",
+      "subcategory": "Footwear",
+      "brand": "Nike",
+      "units_sold": 388,
+      "line_items": 316,
+      "returned_items": 53,
+      "net_revenue": 2347354.75,
+      "gross_profit": 743719.71,
+      "refund_loss": 339610.05,
+      "margin_pct": 31.68,
+      "return_rate_pct": 16.77
+    },
+    {
+      "product_id": "PROD0198",
+      "product_name": "Skechers Formal Leather Loafers",
+      "category": "Fashion",
+      "subcategory": "Footwear",
+      "brand": "Skechers",
+      "units_sold": 235,
+      "line_items": 197,
+      "returned_items": 41,
+      "net_revenue": 1441714.5,
+      "gross_profit": 460737.55,
+      "refund_loss": 323615.25,
+      "margin_pct": 31.96,
+      "return_rate_pct": 20.81
+    },
+    {
+      "product_id": "PROD0168",
+      "product_name": "Vero Moda A-Line Midi Dress",
+      "category": "Fashion",
+      "subcategory": "Women's Ethnic & Western",
+      "brand": "Vero Moda",
+      "units_sold": 378,
+      "line_items": 322,
+      "returned_items": 58,
+      "net_revenue": 1751947.25,
+      "gross_profit": 836000.33,
+      "refund_loss": 318723.1,
+      "margin_pct": 47.72,
+      "return_rate_pct": 18.01
+    },
+    {
+      "product_id": "PROD0190",
+      "product_name": "Campus Casual Sneakers",
+      "category": "Fashion",
+      "subcategory": "Footwear",
+      "brand": "Campus",
+      "units_sold": 278,
+      "line_items": 231,
+      "returned_items": 41,
+      "net_revenue": 1581853.35,
+      "gross_profit": 423544.11,
+      "refund_loss": 297450.65,
+      "margin_pct": 26.78,
+      "return_rate_pct": 17.75
+    },
+    {
+      "product_id": "PROD0179",
+      "product_name": "Zara High-Rise Trousers",
+      "category": "Fashion",
+      "subcategory": "Women's Ethnic & Western",
+      "brand": "Zara",
+      "units_sold": 350,
+      "line_items": 284,
+      "returned_items": 62,
+      "net_revenue": 1269159.05,
+      "gross_profit": 603777.55,
+      "refund_loss": 286871.65,
+      "margin_pct": 47.57,
+      "return_rate_pct": 21.83
+    }
+  ],
+  "discount_impact": [
+    {
+      "discount_band": "0% (Full Price)",
+      "line_items": 19803,
+      "avg_units": 1.19,
+      "net_revenue": 184255840.0,
+      "gross_profit": 44666074.96,
+      "return_rate_pct": 7.98,
+      "margin_pct": 24.24
+    },
+    {
+      "discount_band": "1-10% Discount",
+      "line_items": 39287,
+      "avg_units": 1.19,
+      "net_revenue": 330530790.7,
+      "gross_profit": 59455743.62,
+      "return_rate_pct": 8.06,
+      "margin_pct": 17.99
+    },
+    {
+      "discount_band": "11-20% Discount",
+      "line_items": 25001,
+      "avg_units": 1.19,
+      "net_revenue": 232769311.35,
+      "gross_profit": 15926608.08,
+      "return_rate_pct": 8.18,
+      "margin_pct": 6.84
+    },
+    {
+      "discount_band": ">20% Deep Discount",
+      "line_items": 8925,
+      "avg_units": 1.19,
+      "net_revenue": 20128773.25,
+      "gross_profit": 3786047.37,
+      "return_rate_pct": 11.78,
+      "margin_pct": 18.81
+    }
+  ],
+  "payment_orders": [
+    {
+      "payment_method": "UPI",
+      "total_orders": 30004,
+      "cancelled_orders": 1801,
+      "delivered_revenue": 364397172.95,
+      "avg_ticket": 12962.24,
+      "cancellation_rate_pct": 6.0,
+      "order_share_pct": 46.16
+    },
+    {
+      "payment_method": "COD",
+      "total_orders": 13961,
+      "cancelled_orders": 2473,
+      "delivered_revenue": 150855332.2,
+      "avg_ticket": 13067.19,
+      "cancellation_rate_pct": 17.71,
+      "order_share_pct": 21.48
+    },
+    {
+      "payment_method": "Credit Card",
+      "total_orders": 9819,
+      "cancelled_orders": 580,
+      "delivered_revenue": 115776617.3,
+      "avg_ticket": 12593.74,
+      "cancellation_rate_pct": 5.91,
+      "order_share_pct": 15.11
+    },
+    {
+      "payment_method": "Debit Card",
+      "total_orders": 5416,
+      "cancelled_orders": 344,
+      "delivered_revenue": 65716141.6,
+      "avg_ticket": 12984.07,
+      "cancellation_rate_pct": 6.35,
+      "order_share_pct": 8.33
+    },
+    {
+      "payment_method": "Wallet",
+      "total_orders": 2930,
+      "cancelled_orders": 163,
+      "delivered_revenue": 35606443.65,
+      "avg_ticket": 12837.96,
+      "cancellation_rate_pct": 5.56,
+      "order_share_pct": 4.51
+    },
+    {
+      "payment_method": "Net Banking",
+      "total_orders": 2870,
+      "cancelled_orders": 151,
+      "delivered_revenue": 35333007.6,
+      "avg_ticket": 13016.75,
+      "cancellation_rate_pct": 5.26,
+      "order_share_pct": 4.42
+    }
+  ],
+  "payment_transactions": [
+    {
+      "payment_method": "UPI",
+      "attempts": 31630,
+      "success": 28209,
+      "failed": 2207,
+      "refunded": 1214,
+      "pending": 0,
+      "success_rate_pct": 89.18,
+      "failure_rate_pct": 6.98
+    },
+    {
+      "payment_method": "COD",
+      "attempts": 13961,
+      "success": 11319,
+      "failed": 2473,
+      "refunded": 0,
+      "pending": 169,
+      "success_rate_pct": 81.08,
+      "failure_rate_pct": 17.71
+    },
+    {
+      "payment_method": "Credit Card",
+      "attempts": 10350,
+      "success": 9240,
+      "failed": 733,
+      "refunded": 377,
+      "pending": 0,
+      "success_rate_pct": 89.28,
+      "failure_rate_pct": 7.08
+    },
+    {
+      "payment_method": "Debit Card",
+      "attempts": 5698,
+      "success": 5074,
+      "failed": 388,
+      "refunded": 236,
+      "pending": 0,
+      "success_rate_pct": 89.05,
+      "failure_rate_pct": 6.81
+    },
+    {
+      "payment_method": "Wallet",
+      "attempts": 3094,
+      "success": 2767,
+      "failed": 223,
+      "refunded": 104,
+      "pending": 0,
+      "success_rate_pct": 89.43,
+      "failure_rate_pct": 7.21
+    },
+    {
+      "payment_method": "Net Banking",
+      "attempts": 3024,
+      "success": 2719,
+      "failed": 215,
+      "refunded": 90,
+      "pending": 0,
+      "success_rate_pct": 89.91,
+      "failure_rate_pct": 7.11
+    }
+  ],
+  "return_reasons": [
+    {
+      "return_reason": "Size / Fit Issue",
+      "return_count": 2203,
+      "total_refund": 8332597.45,
+      "avg_refund": 3782.39,
+      "share_pct": 28.09
+    },
+    {
+      "return_reason": "Quality Not As Expected",
+      "return_count": 2057,
+      "total_refund": 13906059.3,
+      "avg_refund": 6760.36,
+      "share_pct": 26.23
+    },
+    {
+      "return_reason": "Defective / Damaged",
+      "return_count": 1478,
+      "total_refund": 17251459.3,
+      "avg_refund": 11672.16,
+      "share_pct": 18.85
+    },
+    {
+      "return_reason": "Changed Mind",
+      "return_count": 883,
+      "total_refund": 5001929.65,
+      "avg_refund": 5664.7,
+      "share_pct": 11.26
+    },
+    {
+      "return_reason": "Wrong Item Delivered",
+      "return_count": 838,
+      "total_refund": 5578966.5,
+      "avg_refund": 6657.48,
+      "share_pct": 10.69
+    },
+    {
+      "return_reason": "Missing Parts / Accessories",
+      "return_count": 383,
+      "total_refund": 4875255.7,
+      "avg_refund": 12729.13,
+      "share_pct": 4.88
+    }
+  ],
+  "category_returns": [
+    {
+      "category": "Fashion",
+      "fulfilled_items": 27163,
+      "returned_items": 4273,
+      "refund_inr": 16166995.6,
+      "return_rate_pct": 15.73
+    },
+    {
+      "category": "Appliances",
+      "fulfilled_items": 4668,
+      "returned_items": 429,
+      "refund_inr": 4018632.7,
+      "return_rate_pct": 9.19
+    },
+    {
+      "category": "Home & Kitchen",
+      "fulfilled_items": 11958,
+      "returned_items": 889,
+      "refund_inr": 2551113.9,
+      "return_rate_pct": 7.43
+    },
+    {
+      "category": "Sports & Fitness",
+      "fulfilled_items": 5400,
+      "returned_items": 370,
+      "refund_inr": 1449424.55,
+      "return_rate_pct": 6.85
+    },
+    {
+      "category": "Electronics",
+      "fulfilled_items": 17726,
+      "returned_items": 1041,
+      "refund_inr": 29645079.95,
+      "return_rate_pct": 5.87
+    },
+    {
+      "category": "Beauty & Personal Care",
+      "fulfilled_items": 17830,
+      "returned_items": 672,
+      "refund_inr": 963123.05,
+      "return_rate_pct": 3.77
+    },
+    {
+      "category": "Books & Stationery",
+      "fulfilled_items": 7100,
+      "returned_items": 168,
+      "refund_inr": 151898.15,
+      "return_rate_pct": 2.37
+    }
+  ],
+  "monthly_refunds": [
+    {
+      "return_month": "2024-01",
+      "returns_count": 104,
+      "refund_inr": 650823.4
+    },
+    {
+      "return_month": "2024-02",
+      "returns_count": 134,
+      "refund_inr": 759158.05
+    },
+    {
+      "return_month": "2024-03",
+      "returns_count": 160,
+      "refund_inr": 918745.05
+    },
+    {
+      "return_month": "2024-04",
+      "returns_count": 127,
+      "refund_inr": 929293.0
+    },
+    {
+      "return_month": "2024-05",
+      "returns_count": 131,
+      "refund_inr": 1083196.55
+    },
+    {
+      "return_month": "2024-06",
+      "returns_count": 168,
+      "refund_inr": 1170268.15
+    },
+    {
+      "return_month": "2024-07",
+      "returns_count": 210,
+      "refund_inr": 1956436.7
+    },
+    {
+      "return_month": "2024-08",
+      "returns_count": 182,
+      "refund_inr": 1445138.5
+    },
+    {
+      "return_month": "2024-09",
+      "returns_count": 184,
+      "refund_inr": 1115903.95
+    },
+    {
+      "return_month": "2024-10",
+      "returns_count": 353,
+      "refund_inr": 2402747.25
+    },
+    {
+      "return_month": "2024-11",
+      "returns_count": 381,
+      "refund_inr": 2397950.0
+    },
+    {
+      "return_month": "2024-12",
+      "returns_count": 242,
+      "refund_inr": 1876452.8
+    },
+    {
+      "return_month": "2025-01",
+      "returns_count": 295,
+      "refund_inr": 1893055.55
+    },
+    {
+      "return_month": "2025-02",
+      "returns_count": 264,
+      "refund_inr": 2004760.1
+    },
+    {
+      "return_month": "2025-03",
+      "returns_count": 317,
+      "refund_inr": 2364225.75
+    },
+    {
+      "return_month": "2025-04",
+      "returns_count": 277,
+      "refund_inr": 2291532.65
+    },
+    {
+      "return_month": "2025-05",
+      "returns_count": 299,
+      "refund_inr": 1950984.2
+    },
+    {
+      "return_month": "2025-06",
+      "returns_count": 339,
+      "refund_inr": 2449838.45
+    },
+    {
+      "return_month": "2025-07",
+      "returns_count": 411,
+      "refund_inr": 3587938.35
+    },
+    {
+      "return_month": "2025-08",
+      "returns_count": 419,
+      "refund_inr": 3252216.95
+    },
+    {
+      "return_month": "2025-09",
+      "returns_count": 439,
+      "refund_inr": 2465491.2
+    },
+    {
+      "return_month": "2025-10",
+      "returns_count": 714,
+      "refund_inr": 4987235.45
+    },
+    {
+      "return_month": "2025-11",
+      "returns_count": 832,
+      "refund_inr": 4968361.45
+    },
+    {
+      "return_month": "2025-12",
+      "returns_count": 725,
+      "refund_inr": 4908521.85
+    },
+    {
+      "return_month": "2026-01",
+      "returns_count": 135,
+      "refund_inr": 1115992.55
+    }
+  ],
+  "state_delivery": [
+    {
+      "state": "Assam",
+      "deliveries": 895,
+      "avg_delivery_days": 7.77,
+      "delayed_orders": 310,
+      "delay_rate_pct": 34.64
+    },
+    {
+      "state": "Bihar",
+      "deliveries": 1116,
+      "avg_delivery_days": 6.59,
+      "delayed_orders": 314,
+      "delay_rate_pct": 28.14
+    },
+    {
+      "state": "Jharkhand",
+      "deliveries": 731,
+      "avg_delivery_days": 6.58,
+      "delayed_orders": 196,
+      "delay_rate_pct": 26.81
+    },
+    {
+      "state": "Chhattisgarh",
+      "deliveries": 506,
+      "avg_delivery_days": 6.48,
+      "delayed_orders": 117,
+      "delay_rate_pct": 23.12
+    },
+    {
+      "state": "Odisha",
+      "deliveries": 1028,
+      "avg_delivery_days": 5.51,
+      "delayed_orders": 242,
+      "delay_rate_pct": 23.54
+    },
+    {
+      "state": "Uttar Pradesh",
+      "deliveries": 3750,
+      "avg_delivery_days": 4.86,
+      "delayed_orders": 734,
+      "delay_rate_pct": 19.57
+    },
+    {
+      "state": "Andhra Pradesh",
+      "deliveries": 1158,
+      "avg_delivery_days": 4.41,
+      "delayed_orders": 205,
+      "delay_rate_pct": 17.7
+    },
+    {
+      "state": "Madhya Pradesh",
+      "deliveries": 2461,
+      "avg_delivery_days": 4.37,
+      "delayed_orders": 415,
+      "delay_rate_pct": 16.86
+    },
+    {
+      "state": "Rajasthan",
+      "deliveries": 2232,
+      "avg_delivery_days": 4.34,
+      "delayed_orders": 366,
+      "delay_rate_pct": 16.4
+    },
+    {
+      "state": "Kerala",
+      "deliveries": 2472,
+      "avg_delivery_days": 4.33,
+      "delayed_orders": 400,
+      "delay_rate_pct": 16.18
+    },
+    {
+      "state": "Punjab",
+      "deliveries": 1684,
+      "avg_delivery_days": 3.62,
+      "delayed_orders": 249,
+      "delay_rate_pct": 14.79
+    },
+    {
+      "state": "Tamil Nadu",
+      "deliveries": 5112,
+      "avg_delivery_days": 3.48,
+      "delayed_orders": 638,
+      "delay_rate_pct": 12.48
+    },
+    {
+      "state": "West Bengal",
+      "deliveries": 3300,
+      "avg_delivery_days": 3.29,
+      "delayed_orders": 493,
+      "delay_rate_pct": 14.94
+    },
+    {
+      "state": "Gujarat",
+      "deliveries": 5036,
+      "avg_delivery_days": 3.25,
+      "delayed_orders": 635,
+      "delay_rate_pct": 12.61
+    },
+    {
+      "state": "Maharashtra",
+      "deliveries": 10861,
+      "avg_delivery_days": 2.49,
+      "delayed_orders": 1231,
+      "delay_rate_pct": 11.33
+    },
+    {
+      "state": "Delhi",
+      "deliveries": 5884,
+      "avg_delivery_days": 2.27,
+      "delayed_orders": 673,
+      "delay_rate_pct": 11.44
+    },
+    {
+      "state": "Telangana",
+      "deliveries": 4453,
+      "avg_delivery_days": 2.23,
+      "delayed_orders": 499,
+      "delay_rate_pct": 11.21
+    },
+    {
+      "state": "Karnataka",
+      "deliveries": 6059,
+      "avg_delivery_days": 2.22,
+      "delayed_orders": 570,
+      "delay_rate_pct": 9.41
+    }
+  ],
+  "city_delivery": [
+    {
+      "city": "Guwahati",
+      "state": "Assam",
+      "deliveries": 895,
+      "avg_delivery_days": 7.77,
+      "delayed_orders": 310,
+      "delay_rate_pct": 34.64
+    },
+    {
+      "city": "Patna",
+      "state": "Bihar",
+      "deliveries": 1116,
+      "avg_delivery_days": 6.59,
+      "delayed_orders": 314,
+      "delay_rate_pct": 28.14
+    },
+    {
+      "city": "Ranchi",
+      "state": "Jharkhand",
+      "deliveries": 731,
+      "avg_delivery_days": 6.58,
+      "delayed_orders": 196,
+      "delay_rate_pct": 26.81
+    },
+    {
+      "city": "Raipur",
+      "state": "Chhattisgarh",
+      "deliveries": 506,
+      "avg_delivery_days": 6.48,
+      "delayed_orders": 117,
+      "delay_rate_pct": 23.12
+    },
+    {
+      "city": "Varanasi",
+      "state": "Uttar Pradesh",
+      "deliveries": 684,
+      "avg_delivery_days": 5.58,
+      "delayed_orders": 174,
+      "delay_rate_pct": 25.44
+    },
+    {
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "deliveries": 1028,
+      "avg_delivery_days": 5.51,
+      "delayed_orders": 242,
+      "delay_rate_pct": 23.54
+    },
+    {
+      "city": "Kanpur",
+      "state": "Uttar Pradesh",
+      "deliveries": 900,
+      "avg_delivery_days": 5.43,
+      "delayed_orders": 180,
+      "delay_rate_pct": 20.0
+    },
+    {
+      "city": "Visakhapatnam",
+      "state": "Andhra Pradesh",
+      "deliveries": 1158,
+      "avg_delivery_days": 4.41,
+      "delayed_orders": 205,
+      "delay_rate_pct": 17.7
+    },
+    {
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "deliveries": 2166,
+      "avg_delivery_days": 4.4,
+      "delayed_orders": 380,
+      "delay_rate_pct": 17.54
+    },
+    {
+      "city": "Bhopal",
+      "state": "Madhya Pradesh",
+      "deliveries": 1009,
+      "avg_delivery_days": 4.37,
+      "delayed_orders": 175,
+      "delay_rate_pct": 17.34
+    },
+    {
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "deliveries": 1452,
+      "avg_delivery_days": 4.37,
+      "delayed_orders": 240,
+      "delay_rate_pct": 16.53
+    },
+    {
+      "city": "Ludhiana",
+      "state": "Punjab",
+      "deliveries": 519,
+      "avg_delivery_days": 4.37,
+      "delayed_orders": 90,
+      "delay_rate_pct": 17.34
+    },
+    {
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "deliveries": 1384,
+      "avg_delivery_days": 4.36,
+      "delayed_orders": 234,
+      "delay_rate_pct": 16.91
+    },
+    {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "deliveries": 2232,
+      "avg_delivery_days": 4.34,
+      "delayed_orders": 366,
+      "delay_rate_pct": 16.4
+    },
+    {
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "deliveries": 1229,
+      "avg_delivery_days": 4.34,
+      "delayed_orders": 198,
+      "delay_rate_pct": 16.11
+    },
+    {
+      "city": "Thiruvananthapuram",
+      "state": "Kerala",
+      "deliveries": 855,
+      "avg_delivery_days": 4.33,
+      "delayed_orders": 139,
+      "delay_rate_pct": 16.26
+    },
+    {
+      "city": "Kochi",
+      "state": "Kerala",
+      "deliveries": 1617,
+      "avg_delivery_days": 4.32,
+      "delayed_orders": 261,
+      "delay_rate_pct": 16.14
+    },
+    {
+      "city": "Vadodara",
+      "state": "Gujarat",
+      "deliveries": 863,
+      "avg_delivery_days": 3.32,
+      "delayed_orders": 118,
+      "delay_rate_pct": 13.67
+    },
+    {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "deliveries": 3300,
+      "avg_delivery_days": 3.29,
+      "delayed_orders": 493,
+      "delay_rate_pct": 14.94
+    },
+    {
+      "city": "Chandigarh",
+      "state": "Punjab",
+      "deliveries": 1165,
+      "avg_delivery_days": 3.28,
+      "delayed_orders": 159,
+      "delay_rate_pct": 13.65
+    },
+    {
+      "city": "Surat",
+      "state": "Gujarat",
+      "deliveries": 1610,
+      "avg_delivery_days": 3.25,
+      "delayed_orders": 201,
+      "delay_rate_pct": 12.48
+    },
+    {
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "deliveries": 2563,
+      "avg_delivery_days": 3.24,
+      "delayed_orders": 316,
+      "delay_rate_pct": 12.33
+    },
+    {
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "deliveries": 3883,
+      "avg_delivery_days": 3.21,
+      "delayed_orders": 440,
+      "delay_rate_pct": 11.33
+    },
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "deliveries": 5884,
+      "avg_delivery_days": 2.27,
+      "delayed_orders": 673,
+      "delay_rate_pct": 11.44
+    },
+    {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "deliveries": 4453,
+      "avg_delivery_days": 2.23,
+      "delayed_orders": 499,
+      "delay_rate_pct": 11.21
+    },
+    {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "deliveries": 6211,
+      "avg_delivery_days": 2.23,
+      "delayed_orders": 661,
+      "delay_rate_pct": 10.64
+    },
+    {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "deliveries": 6059,
+      "avg_delivery_days": 2.22,
+      "delayed_orders": 570,
+      "delay_rate_pct": 9.41
+    },
+    {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "deliveries": 3266,
+      "avg_delivery_days": 2.2,
+      "delayed_orders": 336,
+      "delay_rate_pct": 10.29
+    }
+  ],
+  "state_orders": [
+    {
+      "state": "Maharashtra",
+      "total_orders": 11977,
+      "cancelled_orders": 973,
+      "active_revenue": 141804608.5,
+      "cancellation_rate_pct": 8.12
+    },
+    {
+      "state": "Delhi",
+      "total_orders": 6462,
+      "cancelled_orders": 504,
+      "active_revenue": 78931296.75,
+      "cancellation_rate_pct": 7.8
+    },
+    {
+      "state": "Karnataka",
+      "total_orders": 6699,
+      "cancelled_orders": 557,
+      "active_revenue": 78807502.85,
+      "cancellation_rate_pct": 8.31
+    },
+    {
+      "state": "Gujarat",
+      "total_orders": 5595,
+      "cancelled_orders": 481,
+      "active_revenue": 65742647.5,
+      "cancellation_rate_pct": 8.6
+    },
+    {
+      "state": "Tamil Nadu",
+      "total_orders": 5635,
+      "cancelled_orders": 459,
+      "active_revenue": 63255310.15,
+      "cancellation_rate_pct": 8.15
+    },
+    {
+      "state": "Telangana",
+      "total_orders": 4909,
+      "cancelled_orders": 402,
+      "active_revenue": 59546493.6,
+      "cancellation_rate_pct": 8.19
+    },
+    {
+      "state": "Uttar Pradesh",
+      "total_orders": 4188,
+      "cancelled_orders": 384,
+      "active_revenue": 47423559.95,
+      "cancellation_rate_pct": 9.17
+    },
+    {
+      "state": "West Bengal",
+      "total_orders": 3618,
+      "cancelled_orders": 283,
+      "active_revenue": 44996594.55,
+      "cancellation_rate_pct": 7.82
+    },
+    {
+      "state": "Madhya Pradesh",
+      "total_orders": 2719,
+      "cancelled_orders": 226,
+      "active_revenue": 31474398.6,
+      "cancellation_rate_pct": 8.31
+    },
+    {
+      "state": "Kerala",
+      "total_orders": 2720,
+      "cancelled_orders": 223,
+      "active_revenue": 31376486.85,
+      "cancellation_rate_pct": 8.2
+    },
+    {
+      "state": "Rajasthan",
+      "total_orders": 2492,
+      "cancelled_orders": 233,
+      "active_revenue": 28679617.2,
+      "cancellation_rate_pct": 9.35
+    },
+    {
+      "state": "Punjab",
+      "total_orders": 1872,
+      "cancelled_orders": 169,
+      "active_revenue": 21995928.15,
+      "cancellation_rate_pct": 9.03
+    },
+    {
+      "state": "Andhra Pradesh",
+      "total_orders": 1297,
+      "cancelled_orders": 128,
+      "active_revenue": 15553970.0,
+      "cancellation_rate_pct": 9.87
+    },
+    {
+      "state": "Bihar",
+      "total_orders": 1249,
+      "cancelled_orders": 119,
+      "active_revenue": 15375590.95,
+      "cancellation_rate_pct": 9.53
+    },
+    {
+      "state": "Odisha",
+      "total_orders": 1157,
+      "cancelled_orders": 111,
+      "active_revenue": 14097059.6,
+      "cancellation_rate_pct": 9.59
+    },
+    {
+      "state": "Assam",
+      "total_orders": 1021,
+      "cancelled_orders": 121,
+      "active_revenue": 11283759.0,
+      "cancellation_rate_pct": 11.85
+    },
+    {
+      "state": "Jharkhand",
+      "total_orders": 820,
+      "cancelled_orders": 83,
+      "active_revenue": 9163513.8,
+      "cancellation_rate_pct": 10.12
+    },
+    {
+      "state": "Chhattisgarh",
+      "total_orders": 570,
+      "cancelled_orders": 56,
+      "active_revenue": 8176377.3,
+      "cancellation_rate_pct": 9.82
+    }
+  ]
+}
